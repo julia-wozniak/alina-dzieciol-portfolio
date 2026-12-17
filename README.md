@@ -1,29 +1,12 @@
-# Welcome to your Lovable project
+# Alina Dzięcioł, portfolio
 
-This project was built with [Lovable](https://lovable.dev).
+Static site in Polish (`/`) and English (`/en/`).
 
-## Build with Lovable
+- `data/content.json`: all content (works, recordings, events, reviews, settings).
+- `tools/build-site.mjs`: generates every page into `site/` from the data. No dependencies.
+- `tools/build-data.mjs`: rebuilds `data/content.json` from `live-content-2026-12-13.json` and `content-dec-2026.sql` (needs `npm install`).
+- `site/`: the published site. `site.css` and `site.js` are hand-written; `scrollcraft.*` is the scroll engine.
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Build: `node tools/build-site.mjs`. Events are split into upcoming and past by the build date, so every deploy refreshes them.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+Vercel runs that build on each push to `main` and serves `site/` (see `vercel.json`).
