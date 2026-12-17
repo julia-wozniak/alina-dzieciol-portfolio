@@ -33,13 +33,27 @@
 <div class="sc-wrap contact">
   <header class="page-head"><p class="tempo">Coda</p><h1 class="page-title">Kontakt</h1></header>
   <p class="contact__lead">Zaproszenia na festiwale, zamówienia kompozytorskie i współpraca wykonawcza.</p>
-  <div class="contact__card">
-    <p class="contact__label">E-mail</p>
-    <a class="contact__mail" href="mailto:dzieciol.alina@gmail.com">dzieciol.alina@gmail.com</a>
-    <p class="contact__acts">
-      <button type="button" class="cta" data-copy="dzieciol.alina@gmail.com" data-done="Skopiowano">Kopiuj adres</button>
-      <a class="chip" href="https://mail.google.com/mail/?view=cm&fs=1&to=dzieciol.alina%40gmail.com" target="_blank" rel="noopener">Napisz w Gmailu</a>
-      <a class="chip" href="mailto:dzieciol.alina@gmail.com">Otwórz program pocztowy</a>
+  <form class="cform" data-key="4b6a4244-5c4d-456a-945e-f4fe02cff122" data-subject="Wiadomość ze strony" data-sending="Wysyłanie…" data-ok="Dziękuję, wiadomość została wysłana. Odpowiem najszybciej, jak to możliwe." data-fail="Nie udało się wysłać wiadomości. Spróbuj ponownie albo napisz bezpośrednio na adres e-mail poniżej." data-off="Formularz nie jest jeszcze aktywny. Napisz bezpośrednio na adres e-mail poniżej.">
+    <div class="cform__row">
+      <p class="cform__field"><label for="cf-name">Imię i nazwisko</label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120"></p>
+      <p class="cform__field"><label for="cf-email">Twój e-mail</label><input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200"></p>
+    </div>
+    <fieldset class="cform__topics"><legend>Temat</legend>
+      <label class="cform__topic"><input type="radio" name="topic" value="Zaproszenie na festiwal" checked><span>Zaproszenie na festiwal</span></label><label class="cform__topic"><input type="radio" name="topic" value="Zamówienie kompozytorskie"><span>Zamówienie kompozytorskie</span></label><label class="cform__topic"><input type="radio" name="topic" value="Współpraca wykonawcza"><span>Współpraca wykonawcza</span></label><label class="cform__topic"><input type="radio" name="topic" value="Inne"><span>Inne</span></label>
+    </fieldset>
+    <p class="cform__field"><label for="cf-msg">Wiadomość</label><textarea id="cf-msg" name="message" rows="6" required maxlength="5000"></textarea></p>
+    <input class="cform__trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="cform__act"><button type="submit" class="cta">Wyślij wiadomość</button></p>
+    <p class="cform__status" role="status" aria-live="polite"></p>
+  </form>
+  <div class="contact__card" data-m="bW9jLmxpYW1nQGFuaWxhLmxvaWNlaXpk">
+    <p class="contact__label">Wolisz napisać ze swojej skrzynki?</p>
+    <button type="button" class="cta contact__reveal">Pokaż adres e-mail</button>
+    <a class="contact__mail" hidden></a>
+    <p class="contact__acts" hidden>
+      <button type="button" class="cta" data-copy data-done="Skopiowano">Kopiuj adres</button>
+      <a class="chip" data-gmail target="_blank" rel="noopener">Napisz w Gmailu</a>
+      <a class="chip" data-mailapp>Otwórz program pocztowy</a>
     </p>
     <p class="contact__status" role="status" aria-live="polite"></p>
   </div>
@@ -50,7 +64,7 @@
   
   <footer class="foot">
   <span>© 2026 Alina Dzięcioł</span>
-  <span class="foot__links"><a href="mailto:dzieciol.alina@gmail.com">dzieciol.alina@gmail.com</a><a href="https://www.youtube.com/@alinadziecio3205" rel="me">YouTube</a><a href="https://www.instagram.com/dzieciol.alina/" rel="me">Instagram</a></span>
+  <span class="foot__links"><a href="/contact/">Kontakt</a><a href="https://www.youtube.com/@alinadziecio3205" rel="me">YouTube</a><a href="https://www.instagram.com/dzieciol.alina/" rel="me">Instagram</a></span>
 </footer>
 </section>
 <script src="/scrollcraft.js"></script>

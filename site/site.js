@@ -204,6 +204,25 @@
   }
 })();
 
+// Contact page: the address is stored reversed and base64-encoded so scrapers cannot read it;
+// it is decoded only when the visitor asks for it.
+(function () {
+  var card = document.querySelector('.contact__card[data-m]');
+  if (!card) return;
+  var reveal = card.querySelector('.contact__reveal');
+  reveal.addEventListener('click', function () {
+    var addr = atob(card.getAttribute('data-m')).split('').reverse().join('');
+    var link = card.querySelector('.contact__mail');
+    link.textContent = addr; link.href = 'mailto:' + addr; link.hidden = false;
+    card.querySelector('[data-copy]').setAttribute('data-copy', addr);
+    card.querySelector('[data-gmail]').href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(addr);
+    card.querySelector('[data-mailapp]').href = 'mailto:' + addr;
+    card.querySelector('.contact__acts').hidden = false;
+    reveal.remove();
+    link.focus();
+  });
+})();
+
 // Contact page: copy the address, with a fallback for browsers without the async clipboard.
 (function () {
   var btn = document.querySelector('[data-copy]');
@@ -226,5 +245,36 @@
     }
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, legacy);
     else legacy();
+  });
+})();
+
+// Contact form: posts to Web3Forms. Without a key it says so and points to the email instead.
+(function () {
+  var form = document.querySelector('.cform');
+  if (!form) return;
+  var status = form.querySelector('.cform__status');
+  var btn = form.querySelector('[type=submit]');
+  var label = btn.textContent;
+  function say(msg, bad) { status.textContent = msg; status.classList.toggle('is-bad', !!bad); }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var key = form.getAttribute('data-key');
+    if (!key) { say(form.getAttribute('data-off'), true); return; }
+    var fd = new FormData(form);
+    if (fd.get('botcheck')) return;
+    // Sent as multipart form data: a simple request with no CORS preflight.
+    var data = new FormData();
+    data.append('access_key', key);
+    data.append('subject', form.getAttribute('data-subject') + ': ' + fd.get('topic'));
+    data.append('from_name', fd.get('name'));
+    ['name', 'email', 'topic', 'message'].forEach(function (k) { data.append(k, fd.get(k)); });
+    btn.disabled = true; btn.textContent = form.getAttribute('data-sending'); say('');
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST', body: data
+    }).then(function (r) { return r.json(); }).then(function (res) {
+      if (!res.success) throw new Error(res.message);
+      form.reset(); say(form.getAttribute('data-ok'));
+    }).catch(function () { say(form.getAttribute('data-fail'), true); })
+      .then(function () { btn.disabled = false; btn.textContent = label; });
   });
 })();

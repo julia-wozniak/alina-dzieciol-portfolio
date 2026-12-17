@@ -35,7 +35,6 @@
   <ol>
     <li><a href="#preludio" data-rail="preludio"><span class="vh">Preludio</span></a></li>
     <li><a href="#andante" data-rail="andante"><span class="vh">Andante</span></a></li>
-    <li><a href="#cantabile" data-rail="cantabile"><span class="vh">Cantabile</span></a></li>
     <li><a href="#maestoso" data-rail="maestoso"><span class="vh">Maestoso</span></a></li>
     <li><a href="#notturno" data-rail="notturno"><span class="vh">Notturno</span></a></li>
     <li><a href="#allegretto" data-rail="allegretto"><span class="vh">Allegretto</span></a></li>
@@ -85,70 +84,34 @@
   </div>
 </section>
 
-<!-- CANTABILE: works as a programme list, lit on hover -->
-<section id="cantabile" class="works sc-section" data-sc-act="flow" data-sc-drift="#121829">
-  <div class="sc-wrap">
-    <header class="sec-head"><p class="tempo">Cantabile</p><h2 class="sec-title">Selected works</h2></header>
-    <ol class="prog" data-sc-in data-sc-stagger="70">
-      <li class="prog__row">
-        <a href="/en/works/grinding/">
-          <span class="yr">2022</span>
-          <span class="prog__title">Grinding</span>
-          <span class="prog__forces">clarinet, accordion, cello and percussion</span>
-          <span class="prog__rec">recording</span>
-        </a>
-      </li>
-<li class="prog__row">
-        <a href="/en/works/change/">
-          <span class="yr">2022–2023</span>
-          <span class="prog__title">Change</span>
-          <span class="prog__forces">vibraphone and marimba</span>
-          <span class="prog__rec">recording</span>
-        </a>
-      </li>
-<li class="prog__row">
-        <a href="/en/works/rdza/">
-          <span class="yr">2025</span>
-          <span class="prog__title">Rdza</span>
-          <span class="prog__forces">quarter-tone accordion</span>
-          <span class="prog__rec">recording</span>
-        </a>
-      </li>
-    </ol>
-    <p class="sec-more"><a class="ln" href="/en/works/">All works and the complete catalogue</a></p>
-  </div>
-</section>
 
-<!-- MAESTOSO: the years stamp in, one by one, while the frame holds -->
-<section id="maestoso" class="awards" data-sc-act="pin" data-sc-span="1.25" data-sc-drift="#141b2e">
-  <div data-sc-stage class="awards__stage sc-wrap">
-    <header class="sec-head"><p class="tempo" data-sc-cue="0 1 0">Maestoso</p><h2 class="sec-title" data-sc-cue="0 1 0">Selected awards</h2></header>
-    <ol class="stamps">
-      <li class="stamp" data-sc-cue="0.06">
+<!-- MAESTOSO: the years stamp in one by one, once, when the section arrives (time-based, so it never outruns the reader) -->
+<section id="maestoso" class="awards sc-section" data-sc-act="flow" data-sc-drift="#141b2e">
+  <div class="awards__stage sc-wrap">
+    <header class="sec-head"><p class="tempo">Maestoso</p><h2 class="sec-title">Selected awards</h2></header>
+    <ol class="stamps" data-sc-in data-sc-stagger="80">
+      <li class="stamp">
         <span class="stamp__yr">2026</span>
         <span class="stamp__what">Grand Prize</span>
         <span class="stamp__where">9th Krzysztof Penderecki International Competition for Young Composers</span>
       </li>
-<li class="stamp" data-sc-cue="0.19">
+<li class="stamp">
         <span class="stamp__yr">2025</span>
         <span class="stamp__what">First and Third Prize</span>
         <span class="stamp__where">Józef Świder National Composition Competition</span>
       </li>
-<li class="stamp" data-sc-cue="0.32">
+<li class="stamp">
         <span class="stamp__yr">2022</span>
         <span class="stamp__what">Honourable Mention</span>
         <span class="stamp__where">The Matan Givol International Composition Competition, Tel Aviv</span>
       </li>
-<li class="stamp" data-sc-cue="0.45">
+<li class="stamp">
         <span class="stamp__yr">2020</span>
         <span class="stamp__what">Second Prize (no First Prize awarded)</span>
         <span class="stamp__where">Tadeusz Baird Composition Competition</span>
       </li>
     </ol>
-    <details class="more" data-sc-cue="0.62" data-sc-rise="0">
-      <summary>Further distinctions and scholarships</summary>
-      <ul><li><span class="yr">2026</span> Laureate of the 1st edition of the CoCompose programme, <span class="soft">Adam Mickiewicz Institute</span></li><li><span class="yr">2026</span> „Młoda Polska” scholarship, <span class="soft">Programme of the Minister of Culture and National Heritage for artistic achievement</span></li><li><span class="yr">2021</span> Distinction, <span class="soft">Compositions for Human Rights, Vienna</span></li><li><span class="yr">2021</span> Laureate of the 4th edition of the „Muzyka Naszych Czasów” programme</li><li><span class="yr">2020</span> Third Prize, <span class="soft">11th Zygmunt Mycielski Composition Competition</span></li><li><span class="yr">2018</span> „Młoda Polska” scholarship</li></ul>
-    </details>
+    <p class="sec-more"><a class="ln" href="/en/about/#awards">All awards and scholarships</a></p>
   </div>
 </section>
 
@@ -156,7 +119,8 @@
 <section class="press sc-section" data-sc-act="flow">
   <div class="sc-wrap">
     <header class="sec-head"><p class="tempo">Sotto voce</p><h2 class="sec-title">Press</h2></header>
-    <div class="press__item press__item--lead" data-sc-reveal="right" data-sc-reveal-at="0.12 0.5"><figure class="quote">
+    <div class="press__list" data-sc-in data-sc-stagger="80">
+    <div class="press__item"><figure class="quote">
   <blockquote cite="https://ruchmuzyczny.pl/article/6647-akordeonowe-swieto"><p>The young artist was the only participant to use a quarter-tone accordion in his programme, with a highly effective work written for him by Alina Dzięcioł: Rdza. In his playing, passion and great commitment meet a sensitivity to detail. (Translated from Polish.)</p></blockquote>
   <figcaption>
     <span class="quote__author">Elżbieta Rosińska</span>
@@ -164,7 +128,7 @@
     <a class="ln" href="https://ruchmuzyczny.pl/article/6647-akordeonowe-swieto" rel="noopener">Read the review</a>
   </figcaption>
 </figure></div>
-<div class="press__item press__item--trail" data-sc-reveal="left" data-sc-reveal-at="0.12 0.5"><figure class="quote">
+<div class="press__item"><figure class="quote">
   <blockquote cite="https://glissando.pl/relacje/muzyka-sluchana-przez-szkielko-2023/"><p>The younger generation of sound artists also brought promising ideas. (…) piano impressions seasoned with delicate preparations in Alina Dzięcioł's Piano Sonata. (Translated from Polish.)</p></blockquote>
   <figcaption>
     <span class="quote__author">Agata Pasińska</span>
@@ -172,7 +136,7 @@
     <a class="ln" href="https://glissando.pl/relacje/muzyka-sluchana-przez-szkielko-2023/" rel="noopener">Read the review</a>
   </figcaption>
 </figure></div>
-<div class="press__item press__item--lead" data-sc-reveal="right" data-sc-reveal-at="0.12 0.5"><figure class="quote">
+<div class="press__item"><figure class="quote">
   <blockquote cite="https://pisanezesluchu.pl/konce-konkurs-baird/"><p>Also memorable was Secco for clarinet quartet, which closed the concert. The piece was held together by a motif of repetition: the rapid reiteration of dominant dissonances from the opening gradually re-emerged in new variants, until towards the end it became the trigger for an obsessive, distorted cadencing. (Translated from Polish.)</p></blockquote>
   <figcaption>
     <span class="quote__author">Karolina Dąbek</span>
@@ -180,6 +144,7 @@
     <a class="ln" href="https://pisanezesluchu.pl/konce-konkurs-baird/" rel="noopener">Read the review</a>
   </figcaption>
 </figure></div>
+    </div>
   </div>
 </section>
 
@@ -256,66 +221,9 @@
       </a>
     </article>
   </div>
+  <p class="sc-wrap sec-more notturno__more"><a class="ln" href="/en/works/">All works and the complete catalogue</a><a class="ln" href="/en/works/#theatre">Theatre and performance</a></p>
 </section>
 
-<!-- SCENA: theatre and performance, wiped in like a curtain -->
-<section id="scena" class="theatre sc-section" data-sc-act="flow">
-  <div class="sc-wrap">
-    <header class="sec-head"><p class="tempo">Scena</p><h2 class="sec-title">Theatre and performance</h2></header>
-    <ol class="plays">
-      <li class="play" data-sc-reveal="up" data-sc-reveal-at="0.1 0.4">
-        <span class="yr">2026</span>
-        <div class="play__body">
-          <h3 class="play__title"><a href="https://teatrminiatura.pl/r/bajki-z-krolestwa-lailonii-6/" rel="noopener">Bajki z Królestwa Lailonii</a></h3>
-          <p class="play__role">Music<span class="soft">, Director: Karol Bijata</span></p>
-          <p class="play__desc">Teatr Miejski Miniatura, Gdańsk. Inspired by the writings of Leszek Kołakowski. Premiere 28.11.2026.</p>
-          
-          
-        </div>
-      </li>
-<li class="play" data-sc-reveal="up" data-sc-reveal-at="0.1 0.4">
-        <span class="yr">2026</span>
-        <div class="play__body">
-          <h3 class="play__title"><a href="https://teatrnowy.pl/spektakle/marilyn-monroe-plays-chekhov-tonight/" rel="noopener">Marilyn Monroe (plays Chekhov tonight)</a></h3>
-          <p class="play__role">Sound and music (with Przemysław Śledź)<span class="soft">, Director: Karol Bijata</span></p>
-          <p class="play__desc">Teatr Nowy, Poznań, Third Stage. Direction and text adaptation: Karol Bijata. Music: Alina Dzięcioł, Przemysław Śledź. Set and costumes: Natalia Borys. Cast: Agnieszka Różańska, Przemysław Śledź and Bartosz Włodarczyk (guest, on video).</p>
-          
-          
-        </div>
-      </li>
-<li class="play" data-sc-reveal="up" data-sc-reveal-at="0.1 0.4">
-        <span class="yr">2026</span>
-        <div class="play__body">
-          <h3 class="play__title">Mój niepokój ma przy sobie broń</h3>
-          <p class="play__role">Music and live performance<span class="soft">, Director: Karol Bijata</span></p>
-          <p class="play__desc">Text: Mateusz Pakuła. Scena Sztuki Teatralno-Aktorskiej STA, Poznań.</p>
-          
-          
-        </div>
-      </li>
-<li class="play" data-sc-reveal="up" data-sc-reveal-at="0.1 0.4">
-        <span class="yr">2025</span>
-        <div class="play__body">
-          <h3 class="play__title">Domek Wałmistrza. Remix</h3>
-          <p class="play__role">Music<span class="soft">, Director: Karol Bijata</span></p>
-          
-          
-          
-        </div>
-      </li>
-<li class="play" data-sc-reveal="up" data-sc-reveal-at="0.1 0.4">
-        <span class="yr">2024</span>
-        <div class="play__body">
-          <h3 class="play__title"><a href="https://www.youtube.com/watch?v=6QIWzXLX-_w" rel="noopener">Stłuc. Kręgosłup Tytanii Skrzydło</a></h3>
-          <p class="play__role">Music (electronics)</p>
-          <p class="play__desc">Launch of Anna Adamowicz's book as a performance of music, words and movement (34'). Klub Proza, Wrocław House of Literature, 12.09.2024. Anna Adamowicz (poems), Alina Dzięcioł (music, electronics), Antonina Tosiek (movement direction, set and costumes). The music is inspired by Anna Adamowicz's poems.</p>
-          
-          
-        </div>
-      </li>
-    </ol>
-  </div>
-</section>
 
 <!-- ALLEGRETTO: events as concert-programme rows -->
 <section id="allegretto" class="events sc-section" data-sc-act="flow" data-sc-drift="#121829">
@@ -327,7 +235,7 @@
     <h3 class="ev__title">Album release featuring two works by Alina Dzięcioł</h3>
     
     
-    <p class="ev__role">Composition</p>
+    
     <p><a class="ln" href="https://www.facebook.com/photo/?fbid=122144802567175784&amp;set=a.122095314741175784" rel="noopener">Event page</a></p>
   </div>
 </li>
@@ -336,8 +244,8 @@
   <div class="ev__body">
     <h3 class="ev__title">Bajki z Królestwa Lailonii</h3>
     <p class="ev__place">Teatr Miejski Miniatura, Gdańsk</p>
-    <p class="ev__desc">Directed by Karol Bijata, inspired by the writings of Leszek Kołakowski.</p>
-    <p class="ev__role">Music: Alina Dzięcioł</p>
+    
+    
     <p><a class="ln" href="https://teatrminiatura.pl/r/bajki-z-krolestwa-lailonii-6/" rel="noopener">Event page</a></p>
   </div>
 </li>
@@ -346,8 +254,8 @@
   <div class="ev__body">
     <h3 class="ev__title">„Double bind” for four voices, keyboard and two percussionists, world premiere</h3>
     <p class="ev__place">Gare du Nord, Bazylea</p>
-    <p class="ev__desc">SoloVoices and The Stone Alphabet.</p>
-    <p class="ev__role">Composition</p>
+    
+    
     
   </div>
 </li></ol>
@@ -360,11 +268,11 @@
   <div class="coda__copy">
     <p class="tempo">Coda</p>
     <h2 class="coda__title">Festival invitations, commissions and collaborations with performers.</h2>
-    <p class="coda__act"><a class="cta" href="/en/contact/">Get in touch</a> <a class="ln coda__mail" href="mailto:dzieciol.alina@gmail.com">dzieciol.alina@gmail.com</a></p>
+    <p class="coda__act"><a class="cta" href="/en/contact/">Get in touch</a></p>
   </div>
   <footer class="foot">
   <span>© 2026 Alina Dzięcioł</span>
-  <span class="foot__links"><a href="mailto:dzieciol.alina@gmail.com">dzieciol.alina@gmail.com</a><a href="https://www.youtube.com/@alinadziecio3205" rel="me">YouTube</a><a href="https://www.instagram.com/dzieciol.alina/" rel="me">Instagram</a></span>
+  <span class="foot__links"><a href="/en/contact/">Contact</a><a href="https://www.youtube.com/@alinadziecio3205" rel="me">YouTube</a><a href="https://www.instagram.com/dzieciol.alina/" rel="me">Instagram</a></span>
 </footer>
 </section>
 

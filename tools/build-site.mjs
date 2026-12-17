@@ -10,6 +10,9 @@ const SITE = join(ROOT, 'site');
 const D = JSON.parse(readFileSync(join(ROOT, 'data/content.json'), 'utf8'));
 const TODAY = process.env.SITE_TODAY || new Date().toISOString().slice(0, 10);
 const EMAIL = 'dzieciol.alina@gmail.com';
+// Web3Forms access key for the contact form (public by design: it only lets the form send to Alina's inbox).
+// Empty until the key is created at web3forms.com; the form then tells visitors to use the email instead.
+const FORM_KEY = process.env.WEB3FORMS_KEY || '4b6a4244-5c4d-456a-945e-f4fe02cff122';
 // Photo credits, in the form each photographer asked for.
 const CREDIT = {
   hero: 'Natalia Cichoń',          // alina_portrait.jpg, credit as stored in the CMS gallery
@@ -18,7 +21,8 @@ const CREDIT = {
   concert: 'Wojciech Chrubasik',
 };
 const credit = (lang, who, cls = '') => `<p class="credit${cls ? ' ' + cls : ''}">${esc(STR[lang].photo)} ${esc(who)}</p>`;
-const MAILTO = `mailto:${EMAIL}`;
+// The address never appears as plain text in the HTML: site.js decodes it (reversed, base64) on request.
+const MAIL_ENC = Buffer.from([...EMAIL].reverse().join('')).toString('base64');
 
 // ------------------------------------------------------------------ strings
 const STR = {
@@ -27,7 +31,9 @@ const STR = {
     nav: { about: 'O artystce', works: 'Utwory', events: 'Wydarzenia', contact: 'Kontakt' },
     cta: 'Napisz do mnie',
     contactTitle: 'Kontakt', contactLead: 'Zaproszenia na festiwale, zamówienia kompozytorskie i współpraca wykonawcza.',
-    mailLabel: 'E-mail', copy: 'Kopiuj adres', copied: 'Skopiowano', gmail: 'Napisz w Gmailu', mailApp: 'Otwórz program pocztowy', elsewhere: 'Gdzie indziej',
+    form: { name: 'Imię i nazwisko', email: 'Twój e-mail', topic: 'Temat', topics: ['Zaproszenie na festiwal', 'Zamówienie kompozytorskie', 'Współpraca wykonawcza', 'Inne'], message: 'Wiadomość', send: 'Wyślij wiadomość', sending: 'Wysyłanie…', ok: 'Dziękuję, wiadomość została wysłana. Odpowiem najszybciej, jak to możliwe.', fail: 'Nie udało się wysłać wiadomości. Spróbuj ponownie albo napisz bezpośrednio na adres e-mail poniżej.', off: 'Formularz nie jest jeszcze aktywny. Napisz bezpośrednio na adres e-mail poniżej.', subject: 'Wiadomość ze strony' },
+    direct: 'Wolisz napisać ze swojej skrzynki?',
+    mailLabel: 'E-mail', reveal: 'Pokaż adres e-mail', copy: 'Kopiuj adres', copied: 'Skopiowano', gmail: 'Napisz w Gmailu', mailApp: 'Otwórz program pocztowy', elsewhere: 'Gdzie indziej',
     role1: 'Kompozytorka', role2: 'Muzyka współczesna i elektronika',
     soundOn: 'Włącz dźwięk', soundOff: 'Wyłącz dźwięk', soundHint: 'Przesuń kursor nad pięciolinią',
     toCatalogue: 'Katalog utworów', toAbout: 'O artystce',
@@ -35,7 +41,7 @@ const STR = {
     peakTitle: 'Notacja, instrumenty akustyczne i elektronika',
     peakCaption: 'Partytura gra: nuty zapalają się pod głowicą odtwarzania, a na końcu przechodzą w przebieg fali dźwiękowej.',
     works: 'Wybrane kompozycje', allWorks: 'Wszystkie utwory i pełny katalog', recording: 'nagranie',
-    awards: 'Najważniejsze osiągnięcia', more: 'Pozostałe wyróżnienia i stypendia',
+    awards: 'Najważniejsze osiągnięcia', more: 'Pozostałe wyróżnienia i stypendia', allAwards: 'Wszystkie nagrody i stypendia', awardsAll: 'Nagrody i stypendia', prevWork: 'Poprzedni utwór', nextWork: 'Następny utwór', theatreLink: 'Teatr i performans',
     press: 'Recenzje', readReview: 'Czytaj recenzję',
     recordings: 'Wybrane nagrania', recLead: 'Wykonania utworów Aliny Dzięcioł nagrane podczas koncertów i festiwali.',
     play: 'Odtwórz', radio: 'Audycja radiowa', listen: 'Posłuchaj audycji',
@@ -66,7 +72,9 @@ const STR = {
     nav: { about: 'About', works: 'Works', events: 'Events', contact: 'Contact' },
     cta: 'Get in touch',
     contactTitle: 'Contact', contactLead: 'Festival invitations, commissions and collaborations with performers.',
-    mailLabel: 'Email', copy: 'Copy address', copied: 'Copied', gmail: 'Write in Gmail', mailApp: 'Open mail app', elsewhere: 'Elsewhere',
+    form: { name: 'Name', email: 'Your email', topic: 'Subject', topics: ['Festival invitation', 'Commission', 'Collaboration with performers', 'Other'], message: 'Message', send: 'Send message', sending: 'Sending…', ok: 'Thank you, your message has been sent. I will reply as soon as I can.', fail: 'The message could not be sent. Please try again or write directly to the email address below.', off: 'The form is not active yet. Please write directly to the email address below.', subject: 'Message from the website' },
+    direct: 'Prefer to write from your own inbox?',
+    mailLabel: 'Email', reveal: 'Show email address', copy: 'Copy address', copied: 'Copied', gmail: 'Write in Gmail', mailApp: 'Open mail app', elsewhere: 'Elsewhere',
     role1: 'Composer', role2: 'Contemporary music and electronics',
     soundOn: 'Sound on', soundOff: 'Sound off', soundHint: 'Move the pointer over the staff',
     toCatalogue: 'Catalogue of works', toAbout: 'About Alina',
@@ -74,7 +82,7 @@ const STR = {
     peakTitle: 'Notation, acoustic instruments and electronics',
     peakCaption: 'The score plays: notes light up under the playhead and finally turn into an electronic waveform.',
     works: 'Selected works', allWorks: 'All works and the complete catalogue', recording: 'recording',
-    awards: 'Selected awards', more: 'Further distinctions and scholarships',
+    awards: 'Selected awards', more: 'Further distinctions and scholarships', allAwards: 'All awards and scholarships', awardsAll: 'Awards and scholarships', prevWork: 'Previous work', nextWork: 'Next work', theatreLink: 'Theatre and performance',
     press: 'Press', readReview: 'Read the review',
     recordings: 'Selected recordings', recLead: 'Performances of Alina Dzięcioł’s works, recorded at concerts and festivals.',
     play: 'Play', radio: 'Radio programme', listen: 'Listen to the programme',
@@ -192,7 +200,7 @@ function foot(lang) {
   const st = D.settings;
   return `<footer class="foot">
   <span>© ${new Date().getFullYear()} ${esc(S.copyright)}</span>
-  <span class="foot__links"><a href="${MAILTO}">${EMAIL}</a>${st.youtube ? `<a href="${esc(st.youtube)}" rel="me">YouTube</a>` : ''}${st.instagram ? `<a href="${esc(st.instagram)}" rel="me">Instagram</a>` : ''}</span>
+  <span class="foot__links"><a href="${href(lang, 'contact/')}">${esc(S.nav.contact)}</a>${st.youtube ? `<a href="${esc(st.youtube)}" rel="me">YouTube</a>` : ''}${st.instagram ? `<a href="${esc(st.instagram)}" rel="me">Instagram</a>` : ''}</span>
 </footer>`;
 }
 
@@ -263,7 +271,7 @@ D.reviews.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
 const upcoming = D.events.filter((e) => e.date >= TODAY);
 const past = D.events.filter((e) => e.date < TODAY).reverse();
 
-function eventRow(g, lang) {
+function eventRow(g, lang, compact = false) {
   const S = STR[lang];
   const e = g.items[0];
   // One entry per day; several shows on the same day list their times underneath.
@@ -284,8 +292,8 @@ function eventRow(g, lang) {
   <div class="ev__body">
     <h3 class="ev__title">${t(L(e, 'title', lang))}</h3>
     ${place.length ? `<p class="ev__place">${place.map(esc).join(', ')}</p>` : ''}
-    ${desc ? `<p class="ev__desc">${esc(desc)}</p>` : ''}
-    ${role ? `<p class="ev__role">${esc(role)}</p>` : ''}
+    ${desc && !compact ? `<p class="ev__desc">${esc(desc)}</p>` : ''}
+    ${role && !compact ? `<p class="ev__role">${esc(role)}</p>` : ''}
     ${e.link ? `<p><a class="ln" href="${esc(e.link)}" rel="noopener">${esc(S.eventPage)}</a></p>` : ''}
   </div>
 </li>`;
@@ -358,7 +366,6 @@ function home(lang) {
   const st = D.settings;
   const intro = L(st, 'intro', lang);
   const hi = D.awards.filter((a) => a.highlight);
-  const lo = D.awards.filter((a) => !a.highlight);
   const ev = groupEvents(upcoming).slice(0, 3);
   const recs = recordingsVideo.filter((r) => ['grinding', 'change', 'rdza', 'synchronicznosci', 'swiatla-i-cienie', 'neuroses'].includes(r.work_slug));
   recs.sort((a, b) => ['grinding', 'change', 'rdza', 'synchronicznosci', 'swiatla-i-cienie', 'neuroses'].indexOf(a.work_slug) - ['grinding', 'change', 'rdza', 'synchronicznosci', 'swiatla-i-cienie', 'neuroses'].indexOf(b.work_slug));
@@ -374,7 +381,6 @@ ${bar(lang, '', 'home')}
   <ol>
     <li><a href="#preludio" data-rail="preludio"><span class="vh">Preludio</span></a></li>
     <li><a href="#andante" data-rail="andante"><span class="vh">Andante</span></a></li>
-    <li><a href="#cantabile" data-rail="cantabile"><span class="vh">Cantabile</span></a></li>
     <li><a href="#maestoso" data-rail="maestoso"><span class="vh">Maestoso</span></a></li>
     <li><a href="#notturno" data-rail="notturno"><span class="vh">Notturno</span></a></li>
     <li><a href="#allegretto" data-rail="allegretto"><span class="vh">Allegretto</span></a></li>
@@ -424,39 +430,19 @@ ${bar(lang, '', 'home')}
   </div>
 </section>
 
-<!-- CANTABILE: works as a programme list, lit on hover -->
-<section id="cantabile" class="works sc-section" data-sc-act="flow" data-sc-drift="#121829">
-  <div class="sc-wrap">
-    <header class="sec-head"><p class="tempo">Cantabile</p><h2 class="sec-title">${esc(S.works)}</h2></header>
-    <ol class="prog" data-sc-in data-sc-stagger="70">
-      ${featured.map((w) => `<li class="prog__row">
-        <a href="${href(lang, `works/${w.slug}/`)}">
-          <span class="yr">${esc(yearOf(w))}</span>
-          <span class="prog__title">${t(w.title)}</span>
-          <span class="prog__forces">${t(L(w, 'forces', lang))}</span>
-          ${hasVideo(w) ? `<span class="prog__rec">${esc(S.recording)}</span>` : '<span></span>'}
-        </a>
-      </li>`).join('\n')}
-    </ol>
-    <p class="sec-more"><a class="ln" href="${href(lang, 'works/')}">${esc(S.allWorks)}</a></p>
-  </div>
-</section>
 
-<!-- MAESTOSO: the years stamp in, one by one, while the frame holds -->
-<section id="maestoso" class="awards" data-sc-act="pin" data-sc-span="1.25" data-sc-drift="#141b2e">
-  <div data-sc-stage class="awards__stage sc-wrap">
-    <header class="sec-head"><p class="tempo" data-sc-cue="0 1 0">Maestoso</p><h2 class="sec-title" data-sc-cue="0 1 0">${esc(S.awards)}</h2></header>
-    <ol class="stamps">
-      ${hi.map((a, i) => `<li class="stamp" data-sc-cue="${(0.06 + i * 0.13).toFixed(2)}">
+<!-- MAESTOSO: the years stamp in one by one, once, when the section arrives (time-based, so it never outruns the reader) -->
+<section id="maestoso" class="awards sc-section" data-sc-act="flow" data-sc-drift="#141b2e">
+  <div class="awards__stage sc-wrap">
+    <header class="sec-head"><p class="tempo">Maestoso</p><h2 class="sec-title">${esc(S.awards)}</h2></header>
+    <ol class="stamps" data-sc-in data-sc-stagger="80">
+      ${hi.map((a, i) => `<li class="stamp">
         <span class="stamp__yr">${a.year}</span>
         <span class="stamp__what">${t(L(a, 'title', lang))}</span>
         <span class="stamp__where">${t(L(a, 'description', lang))}</span>
       </li>`).join('\n')}
     </ol>
-    <details class="more" data-sc-cue="0.62" data-sc-rise="0">
-      <summary>${esc(S.more)}</summary>
-      <ul>${lo.map((a) => `<li><span class="yr">${a.year}</span> ${t(L(a, 'title', lang))}${L(a, 'description', lang) && a.year !== 2018 ? `, <span class="soft">${t(L(a, 'description', lang))}</span>` : ''}</li>`).join('')}</ul>
-    </details>
+    <p class="sec-more"><a class="ln" href="${href(lang, 'about/#awards')}">${esc(S.allAwards)}</a></p>
   </div>
 </section>
 
@@ -464,7 +450,9 @@ ${bar(lang, '', 'home')}
 <section class="press sc-section" data-sc-act="flow">
   <div class="sc-wrap">
     <header class="sec-head"><p class="tempo">Sotto voce</p><h2 class="sec-title">${esc(S.press)}</h2></header>
-    ${D.reviews.map((r, i) => `<div class="press__item press__item--${i % 2 ? 'trail' : 'lead'}" data-sc-reveal="${i % 2 ? 'left' : 'right'}" data-sc-reveal-at="0.12 0.5">${reviewBlock(r, lang)}</div>`).join('\n')}
+    <div class="press__list" data-sc-in data-sc-stagger="80">
+    ${D.reviews.map((r) => `<div class="press__item">${reviewBlock(r, lang)}</div>`).join('\n')}
+    </div>
   </div>
 </section>
 
@@ -501,32 +489,15 @@ ${bar(lang, '', 'home')}
       </a>
     </article>`).join('')}
   </div>
+  <p class="sc-wrap sec-more notturno__more"><a class="ln" href="${href(lang, 'works/')}">${esc(S.allWorks)}</a><a class="ln" href="${href(lang, 'works/#theatre')}">${esc(S.theatreLink)}</a></p>
 </section>
 
-<!-- SCENA: theatre and performance, wiped in like a curtain -->
-<section id="scena" class="theatre sc-section" data-sc-act="flow">
-  <div class="sc-wrap">
-    <header class="sec-head"><p class="tempo">Scena</p><h2 class="sec-title">${esc(S.theatre)}</h2></header>
-    <ol class="plays">
-      ${D.theatre.map((p) => `<li class="play" data-sc-reveal="up" data-sc-reveal-at="0.1 0.4">
-        <span class="yr">${p.year}</span>
-        <div class="play__body">
-          <h3 class="play__title">${p.link ? `<a href="${esc(p.link)}" rel="noopener">${t(p.title)}</a>` : t(p.title)}</h3>
-          <p class="play__role">${t(L(p, 'role', lang))}${p.director ? `<span class="soft">, ${esc(S.director)}: ${t(p.director)}</span>` : ''}</p>
-          ${L(p, 'description', lang) ? `<p class="play__desc">${t(L(p, 'description', lang))}</p>` : ''}
-          ${p.poster_url ? `<img class="play__poster" src="${esc(p.poster_url)}" alt="" loading="lazy">` : ''}
-          ${[p.audio_url, p.audio2_url].filter(Boolean).map((a) => `<audio controls preload="none" src="${esc(a)}"></audio>`).join('')}
-        </div>
-      </li>`).join('\n')}
-    </ol>
-  </div>
-</section>
 
 <!-- ALLEGRETTO: events as concert-programme rows -->
 <section id="allegretto" class="events sc-section" data-sc-act="flow" data-sc-drift="#121829">
   <div class="sc-wrap">
     <header class="sec-head"><p class="tempo">Allegretto</p><h2 class="sec-title">${esc(S.upcoming)}</h2></header>
-    <ol class="evs" data-sc-in data-sc-stagger="60">${ev.map((g) => eventRow(g, lang)).join('\n')}</ol>
+    <ol class="evs" data-sc-in data-sc-stagger="60">${ev.map((g) => eventRow(g, lang, true)).join('\n')}</ol>
     <p class="sec-more"><a class="ln" href="${href(lang, 'events/')}">${esc(S.allEvents)}</a></p>
   </div>
 </section>
@@ -536,7 +507,7 @@ ${bar(lang, '', 'home')}
   <div class="coda__copy">
     <p class="tempo">Coda</p>
     <h2 class="coda__title">${esc(S.codaTitle)}</h2>
-    <p class="coda__act"><a class="cta" href="${href(lang, 'contact/')}">${esc(S.cta)}</a> <a class="ln coda__mail" href="${MAILTO}">${EMAIL}</a></p>
+    <p class="coda__act"><a class="cta" href="${href(lang, 'contact/')}">${esc(S.cta)}</a></p>
   </div>
   ${foot(lang)}
 </section>
@@ -548,7 +519,8 @@ ${scripts}
 </html>`;
 }
 
-function shell(lang, path, current, title, desc, body, cls, coda = true) {
+// Inner pages end with the footer only; the closing invitation lives on the home page and the contact page.
+function shell(lang, path, current, title, desc, body, cls, coda = false) {
   return `${head(lang, title, desc, path)}
 <body class="${cls}">
 <div class="sc-grain" aria-hidden="true"></div>
@@ -559,7 +531,7 @@ ${body}
 <section class="coda coda--page${coda ? '' : ' coda--bare'}">
   ${coda ? `<div class="sc-wrap coda__copy">
     <h2 class="coda__title">${esc(STR[lang].codaTitle)}</h2>
-    <p class="coda__act"><a class="cta" href="${href(lang, 'contact/')}">${esc(STR[lang].cta)}</a> <a class="ln coda__mail" href="${MAILTO}">${EMAIL}</a></p>
+    <p class="coda__act"><a class="cta" href="${href(lang, 'contact/')}">${esc(STR[lang].cta)}</a></p>
   </div>` : ''}
   ${foot(lang)}
 </section>
@@ -567,6 +539,25 @@ ${scripts}
 <script>ScrollCraft.mount(document.body);</script>
 </body>
 </html>`;
+}
+
+function theatreBlock(lang) {
+  const S = STR[lang];
+  return `<section id="theatre" class="theatre block" aria-labelledby="theatre-h">
+    <header class="sec-head"><p class="tempo">Scena</p><h2 class="sec-title" id="theatre-h">${esc(S.theatre)}</h2></header>
+    <ol class="plays" data-sc-in data-sc-stagger="70">
+      ${D.theatre.map((p) => `<li class="play">
+        <span class="yr">${p.year}</span>
+        <div class="play__body">
+          <h3 class="play__title">${p.link ? `<a href="${esc(p.link)}" rel="noopener">${t(p.title)}</a>` : t(p.title)}</h3>
+          <p class="play__role">${t(L(p, 'role', lang))}${p.director ? `<span class="soft">, ${esc(S.director)}: ${t(p.director)}</span>` : ''}</p>
+          ${L(p, 'description', lang) ? `<p class="play__desc">${t(L(p, 'description', lang))}</p>` : ''}
+          ${p.poster_url ? `<img class="play__poster" src="${esc(p.poster_url)}" alt="" loading="lazy">` : ''}
+          ${[p.audio_url, p.audio2_url].filter(Boolean).map((a) => `<audio controls preload="none" src="${esc(a)}"></audio>`).join('')}
+        </div>
+      </li>`).join('\n')}
+    </ol>
+</section>`;
 }
 
 function worksPage(lang) {
@@ -597,6 +588,7 @@ function worksPage(lang) {
     <p class="tempo">Opus</p>
     <h1 class="page-title">${esc(S.nav.works)}</h1>
     <p class="sc-body soft works-lead">${esc(S.worksLead)}</p>
+    <p class="works-jump"><a class="ln" href="#theatre">${esc(S.theatreLink)}</a></p>
   </header>
 
   <section class="start" aria-labelledby="start-h">
@@ -637,6 +629,7 @@ function worksPage(lang) {
       <button type="button" class="ln wl-clear" data-wl-clear>${esc(S.clear)}</button>
     </div>
   </div>
+  ${theatreBlock(lang)}
 </div>`;
   return shell(lang, 'works/', 'works', `${S.nav.works} | Alina Dzięcioł`, S.metaDesc, body, 'page-works');
 }
@@ -657,10 +650,16 @@ function workPage(lang, w) {
     ${prem ? `<div class="facts__wide"><dt>${esc(S.premiere)}</dt><dd>${esc(prem)}</dd></div>` : ''}
     ${w.performers ? `<div class="facts__wide"><dt>${esc(S.performers)}</dt><dd>${t(w.performers)}</dd></div>` : ''}
   </dl>
+  ${videosFor(w).map((u) => `<div class="work__video">${lite(u, w.title, lang, 'lite--wide')}</div>`).join('\n  ')}
   ${desc ? `<div class="work__desc sc-body">${paras(desc)}</div>` : ''}
   ${extra ? `<p class="work__extra soft">${t(extra)}</p>` : ''}
   ${revs.map((r) => reviewBlock(r, lang, 'quote quote--pull')).join('')}
-  ${videosFor(w).map((u) => `<div class="work__video">${lite(u, w.title, lang, 'lite--wide')}</div>`).join('\n  ')}
+  ${(() => {
+    const seq = [...detailed].sort((x, y) => y.year - x.year || x.title.localeCompare(y.title, 'pl'));
+    const i = seq.indexOf(w), prev = seq[i - 1], next = seq[i + 1];
+    const a = (x, cls, lbl) => x ? `<a class="pager__${cls}" href="${href(lang, `works/${x.slug}/`)}"><span class="pager__lbl">${esc(lbl)}</span><span class="pager__t">${t(x.title)}</span></a>` : '<span></span>';
+    return `<nav class="pager" aria-label="${esc(S.nav.works)}">${a(prev, 'prev', S.prevWork)}${a(next, 'next', S.nextWork)}</nav>`;
+  })()}
 </article>`;
   return shell(lang, `works/${w.slug}/`, 'works', `${clean(w.title)} | Alina Dzięcioł`, `${clean(w.title)}, ${L(w, 'forces', lang)}. ${S.metaTitle}.`, body, 'page-work');
 }
@@ -681,6 +680,8 @@ function aboutPage(lang) {
       ${bio.map((p) => `<p>${esc(p)}</p>`).join('\n')}
       <h2 class="sec-title sec-title--sm">${esc(S.teaching)}</h2>
       <p>${t(L(D.settings, 'teaching', lang))}</p>
+      <h2 class="sec-title sec-title--sm" id="awards">${esc(S.awardsAll)}</h2>
+      <ol class="awl">${[...D.awards].sort((a, b) => b.year - a.year).map((a) => `<li><span class="yr">${a.year}</span><span><span class="awl__t">${t(L(a, 'title', lang))}</span>${L(a, 'description', lang) ? `<span class="awl__d">${t(L(a, 'description', lang))}</span>` : ''}</span></li>`).join('')}</ol>
     </div>
   </div>
 </div>`;
@@ -703,18 +704,31 @@ function eventsPage(lang) {
 function contactPage(lang) {
   const S = STR[lang];
   const st = D.settings;
-  const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(EMAIL)}`;
   const social = [st.youtube && ['YouTube', st.youtube], st.instagram && ['Instagram', st.instagram]].filter(Boolean);
   const body = `<div class="sc-wrap contact">
   <header class="page-head"><p class="tempo">Coda</p><h1 class="page-title">${esc(S.contactTitle)}</h1></header>
   <p class="contact__lead">${esc(S.contactLead)}</p>
-  <div class="contact__card">
-    <p class="contact__label">${esc(S.mailLabel)}</p>
-    <a class="contact__mail" href="${MAILTO}">${EMAIL}</a>
-    <p class="contact__acts">
-      <button type="button" class="cta" data-copy="${EMAIL}" data-done="${esc(S.copied)}">${esc(S.copy)}</button>
-      <a class="chip" href="${gmail}" target="_blank" rel="noopener">${esc(S.gmail)}</a>
-      <a class="chip" href="${MAILTO}">${esc(S.mailApp)}</a>
+  <form class="cform" data-key="${FORM_KEY}" data-subject="${esc(S.form.subject)}" data-sending="${esc(S.form.sending)}" data-ok="${esc(S.form.ok)}" data-fail="${esc(S.form.fail)}" data-off="${esc(S.form.off)}">
+    <div class="cform__row">
+      <p class="cform__field"><label for="cf-name">${esc(S.form.name)}</label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120"></p>
+      <p class="cform__field"><label for="cf-email">${esc(S.form.email)}</label><input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200"></p>
+    </div>
+    <fieldset class="cform__topics"><legend>${esc(S.form.topic)}</legend>
+      ${S.form.topics.map((t, i) => `<label class="cform__topic"><input type="radio" name="topic" value="${esc(t)}"${i === 0 ? ' checked' : ''}><span>${esc(t)}</span></label>`).join('')}
+    </fieldset>
+    <p class="cform__field"><label for="cf-msg">${esc(S.form.message)}</label><textarea id="cf-msg" name="message" rows="6" required maxlength="5000"></textarea></p>
+    <input class="cform__trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="cform__act"><button type="submit" class="cta">${esc(S.form.send)}</button></p>
+    <p class="cform__status" role="status" aria-live="polite"></p>
+  </form>
+  <div class="contact__card" data-m="${MAIL_ENC}">
+    <p class="contact__label">${esc(S.direct)}</p>
+    <button type="button" class="cta contact__reveal">${esc(S.reveal)}</button>
+    <a class="contact__mail" hidden></a>
+    <p class="contact__acts" hidden>
+      <button type="button" class="cta" data-copy data-done="${esc(S.copied)}">${esc(S.copy)}</button>
+      <a class="chip" data-gmail target="_blank" rel="noopener">${esc(S.gmail)}</a>
+      <a class="chip" data-mailapp>${esc(S.mailApp)}</a>
     </p>
     <p class="contact__status" role="status" aria-live="polite"></p>
   </div>

@@ -33,13 +33,27 @@
 <div class="sc-wrap contact">
   <header class="page-head"><p class="tempo">Coda</p><h1 class="page-title">Contact</h1></header>
   <p class="contact__lead">Festival invitations, commissions and collaborations with performers.</p>
-  <div class="contact__card">
-    <p class="contact__label">Email</p>
-    <a class="contact__mail" href="mailto:dzieciol.alina@gmail.com">dzieciol.alina@gmail.com</a>
-    <p class="contact__acts">
-      <button type="button" class="cta" data-copy="dzieciol.alina@gmail.com" data-done="Copied">Copy address</button>
-      <a class="chip" href="https://mail.google.com/mail/?view=cm&fs=1&to=dzieciol.alina%40gmail.com" target="_blank" rel="noopener">Write in Gmail</a>
-      <a class="chip" href="mailto:dzieciol.alina@gmail.com">Open mail app</a>
+  <form class="cform" data-key="4b6a4244-5c4d-456a-945e-f4fe02cff122" data-subject="Message from the website" data-sending="Sending…" data-ok="Thank you, your message has been sent. I will reply as soon as I can." data-fail="The message could not be sent. Please try again or write directly to the email address below." data-off="The form is not active yet. Please write directly to the email address below.">
+    <div class="cform__row">
+      <p class="cform__field"><label for="cf-name">Name</label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120"></p>
+      <p class="cform__field"><label for="cf-email">Your email</label><input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200"></p>
+    </div>
+    <fieldset class="cform__topics"><legend>Subject</legend>
+      <label class="cform__topic"><input type="radio" name="topic" value="Festival invitation" checked><span>Festival invitation</span></label><label class="cform__topic"><input type="radio" name="topic" value="Commission"><span>Commission</span></label><label class="cform__topic"><input type="radio" name="topic" value="Collaboration with performers"><span>Collaboration with performers</span></label><label class="cform__topic"><input type="radio" name="topic" value="Other"><span>Other</span></label>
+    </fieldset>
+    <p class="cform__field"><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" rows="6" required maxlength="5000"></textarea></p>
+    <input class="cform__trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="cform__act"><button type="submit" class="cta">Send message</button></p>
+    <p class="cform__status" role="status" aria-live="polite"></p>
+  </form>
+  <div class="contact__card" data-m="bW9jLmxpYW1nQGFuaWxhLmxvaWNlaXpk">
+    <p class="contact__label">Prefer to write from your own inbox?</p>
+    <button type="button" class="cta contact__reveal">Show email address</button>
+    <a class="contact__mail" hidden></a>
+    <p class="contact__acts" hidden>
+      <button type="button" class="cta" data-copy data-done="Copied">Copy address</button>
+      <a class="chip" data-gmail target="_blank" rel="noopener">Write in Gmail</a>
+      <a class="chip" data-mailapp>Open mail app</a>
     </p>
     <p class="contact__status" role="status" aria-live="polite"></p>
   </div>
@@ -50,7 +64,7 @@
   
   <footer class="foot">
   <span>© 2026 Alina Dzięcioł</span>
-  <span class="foot__links"><a href="mailto:dzieciol.alina@gmail.com">dzieciol.alina@gmail.com</a><a href="https://www.youtube.com/@alinadziecio3205" rel="me">YouTube</a><a href="https://www.instagram.com/dzieciol.alina/" rel="me">Instagram</a></span>
+  <span class="foot__links"><a href="/en/contact/">Contact</a><a href="https://www.youtube.com/@alinadziecio3205" rel="me">YouTube</a><a href="https://www.instagram.com/dzieciol.alina/" rel="me">Instagram</a></span>
 </footer>
 </section>
 <script src="/scrollcraft.js"></script>
