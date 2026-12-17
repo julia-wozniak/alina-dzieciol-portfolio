@@ -456,20 +456,13 @@ ${bar(lang, '', 'home')}
   </div>
 </section>
 
-<!-- NOTTURNO: recordings in a lowered-light band; the real electronics photo is the back plane -->
+<!-- NOTTURNO: recordings. Plain section head aligned to the content column; no photo band (the electronics photo moved to the contact page on 2026-12-17). -->
 <section id="notturno" class="notturno" data-sc-act="flow" data-sc-drift="#0b0f1b">
-  <div class="notturno__band">
-    <picture class="notturno__photo" data-sc-parallax="0.14">
-      <source media="(max-width: 860px)" srcset="/assets/electronics-m.webp">
-      <img src="/assets/electronics.webp" width="1920" height="1282" alt="${esc(S.electronicsAlt)}" loading="lazy">
-    </picture>
-    <div class="notturno__head sc-wrap" data-sc-parallax="-0.06">
-      <p class="tempo">Notturno</p>
-      <h2 class="sec-title">${esc(S.recordings)}</h2>
-      <p class="sc-body">${esc(S.recLead)}</p>
-    </div>
-    ${credit(lang, CREDIT.electronics, 'credit--band')}
-  </div>
+  <header class="sc-wrap sec-head notturno__head">
+    <p class="tempo">Notturno</p>
+    <h2 class="sec-title">${esc(S.recordings)}</h2>
+    <p class="sc-body">${esc(S.recLead)}</p>
+  </header>
   <div class="sc-wrap recs" data-sc-in data-sc-stagger="60">
     ${recs.map((r) => {
       const w = workForRec(r);
@@ -706,8 +699,20 @@ function contactPage(lang) {
   const st = D.settings;
   const social = [st.youtube && ['YouTube', st.youtube], st.instagram && ['Instagram', st.instagram]].filter(Boolean);
   const body = `<div class="sc-wrap contact">
+  <div class="contact__intro">
+  <div class="contact__text">
   <header class="page-head"><p class="tempo">Coda</p><h1 class="page-title">${esc(S.contactTitle)}</h1></header>
   <p class="contact__lead">${esc(S.contactLead)}</p>
+  </div>
+  <figure class="contact__photo">
+    <picture>
+      <source media="(max-width: 860px)" srcset="/assets/electronics-m.webp">
+      <img src="/assets/electronics.webp" width="1920" height="1282" alt="${esc(S.electronicsAlt)}" loading="lazy">
+    </picture>
+    ${credit(lang, CREDIT.electronics)}
+  </figure>
+  </div>
+  <div class="contact__main">
   <form class="cform" data-key="${FORM_KEY}" data-subject="${esc(S.form.subject)}" data-sending="${esc(S.form.sending)}" data-ok="${esc(S.form.ok)}" data-fail="${esc(S.form.fail)}" data-off="${esc(S.form.off)}">
     <div class="cform__row">
       <p class="cform__field"><label for="cf-name">${esc(S.form.name)}</label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120"></p>
@@ -721,16 +726,7 @@ function contactPage(lang) {
     <p class="cform__act"><button type="submit" class="cta">${esc(S.form.send)}</button></p>
     <p class="cform__status" role="status" aria-live="polite"></p>
   </form>
-  <div class="contact__card" data-m="${MAIL_ENC}">
-    <p class="contact__label">${esc(S.direct)}</p>
-    <button type="button" class="cta contact__reveal">${esc(S.reveal)}</button>
-    <a class="contact__mail" hidden></a>
-    <p class="contact__acts" hidden>
-      <button type="button" class="cta" data-copy data-done="${esc(S.copied)}">${esc(S.copy)}</button>
-      <a class="chip" data-gmail target="_blank" rel="noopener">${esc(S.gmail)}</a>
-      <a class="chip" data-mailapp>${esc(S.mailApp)}</a>
-    </p>
-    <p class="contact__status" role="status" aria-live="polite"></p>
+  <!-- Email reveal card removed for now (user, 2026-12-17); site.js still supports .contact__card[data-m] if it returns. -->
   </div>
   ${social.length ? `<div class="contact__more"><p class="contact__label">${esc(S.elsewhere)}</p><p class="contact__social">${social.map(([n, u]) => `<a class="ln" href="${esc(u)}" rel="me">${n}</a>`).join('')}</p></div>` : ''}
 </div>`;

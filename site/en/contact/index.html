@@ -31,8 +31,20 @@
 </header>
 <main id="main" class="page">
 <div class="sc-wrap contact">
+  <div class="contact__intro">
+  <div class="contact__text">
   <header class="page-head"><p class="tempo">Coda</p><h1 class="page-title">Contact</h1></header>
   <p class="contact__lead">Festival invitations, commissions and collaborations with performers.</p>
+  </div>
+  <figure class="contact__photo">
+    <picture>
+      <source media="(max-width: 860px)" srcset="/assets/electronics-m.webp">
+      <img src="/assets/electronics.webp" width="1920" height="1282" alt="Alina Dzięcioł performing live electronics" loading="lazy">
+    </picture>
+    <p class="credit">Photo: Max Pflegel / WDL</p>
+  </figure>
+  </div>
+  <div class="contact__main">
   <form class="cform" data-key="4b6a4244-5c4d-456a-945e-f4fe02cff122" data-subject="Message from the website" data-sending="Sending…" data-ok="Thank you, your message has been sent. I will reply as soon as I can." data-fail="The message could not be sent. Please try again or write directly to the email address below." data-off="The form is not active yet. Please write directly to the email address below.">
     <div class="cform__row">
       <p class="cform__field"><label for="cf-name">Name</label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120"></p>
@@ -46,16 +58,7 @@
     <p class="cform__act"><button type="submit" class="cta">Send message</button></p>
     <p class="cform__status" role="status" aria-live="polite"></p>
   </form>
-  <div class="contact__card" data-m="bW9jLmxpYW1nQGFuaWxhLmxvaWNlaXpk">
-    <p class="contact__label">Prefer to write from your own inbox?</p>
-    <button type="button" class="cta contact__reveal">Show email address</button>
-    <a class="contact__mail" hidden></a>
-    <p class="contact__acts" hidden>
-      <button type="button" class="cta" data-copy data-done="Copied">Copy address</button>
-      <a class="chip" data-gmail target="_blank" rel="noopener">Write in Gmail</a>
-      <a class="chip" data-mailapp>Open mail app</a>
-    </p>
-    <p class="contact__status" role="status" aria-live="polite"></p>
+  <!-- Email reveal card removed for now (user, 2026-12-17); site.js still supports .contact__card[data-m] if it returns. -->
   </div>
   <div class="contact__more"><p class="contact__label">Elsewhere</p><p class="contact__social"><a class="ln" href="https://www.youtube.com/@alinadziecio3205" rel="me">YouTube</a><a class="ln" href="https://www.instagram.com/dzieciol.alina/" rel="me">Instagram</a></p></div>
 </div>
