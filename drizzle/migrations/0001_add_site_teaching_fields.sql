@@ -1,0 +1,1 @@
+ALTER TABLE public.site_settings ADD COLUMN IF NOT EXISTS teaching_pl text; ALTER TABLE public.site_settings ADD COLUMN IF NOT EXISTS teaching_en text;

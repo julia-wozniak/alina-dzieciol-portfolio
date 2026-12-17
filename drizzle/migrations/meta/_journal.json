@@ -1,0 +1,76 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794307263665,
+      "tag": "0000_migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794560943520,
+      "tag": "0001_add_site_teaching_fields",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794567199589,
+      "tag": "0002_restrict_media_reads_to_admin",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797171179663,
+      "tag": "0003_admin_by_configured_email",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797171317413,
+      "tag": "0004_notify_email_admin_rpcs",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797171579369,
+      "tag": "0005_events_time_and_tickets",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1797172487223,
+      "tag": "0006_seo_descriptions_composer_only",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1797526827210,
+      "tag": "0007_catalogue_reviews_theatre_radio",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1797526856967,
+      "tag": "0008_events_blank_time_when_missing",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1797526864520,
+      "tag": "0009_content_dec_2026",
+      "breakpoints": true
+    }
+  ]
+}
