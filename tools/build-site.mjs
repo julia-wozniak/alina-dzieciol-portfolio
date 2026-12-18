@@ -230,6 +230,18 @@ export function videosFor(w, recordings = D.recordings) {
 }
 const hasVideo = (w) => videosFor(w).length > 0;
 
+// A work's videos. With more than one performance, each video is captioned from its recording row
+// (performers, then where and when), so visitors can tell the performances apart.
+function workVideos(w, lang) {
+  const urls = videosFor(w);
+  const recFor = (u) => D.recordings.find((r) => r.work_slug === w.slug && ytId(r.embed_url) === ytId(u));
+  return urls.map((u) => {
+    const r = urls.length > 1 ? recFor(u) : null;
+    const cap = r ? [r.performers, L(r, 'description', lang)].filter(Boolean) : [];
+    return `<figure class="work__video">${lite(u, w.title, lang, 'lite--wide')}${cap.length ? `<figcaption class="work__vcap">${cap.map((c, i) => i ? `<span class="soft">${t(c)}</span>` : `<span>${t(c)}</span>`).join('')}</figcaption>` : ''}</figure>`;
+  }).join('\n  ');
+}
+
 // Group consecutive dates of the same production into one row.
 function groupEvents(list) {
   const out = [];
@@ -643,7 +655,7 @@ function workPage(lang, w) {
     ${prem ? `<div class="facts__wide"><dt>${esc(S.premiere)}</dt><dd>${esc(prem)}</dd></div>` : ''}
     ${w.performers ? `<div class="facts__wide"><dt>${esc(S.performers)}</dt><dd>${t(w.performers)}</dd></div>` : ''}
   </dl>
-  ${videosFor(w).map((u) => `<div class="work__video">${lite(u, w.title, lang, 'lite--wide')}</div>`).join('\n  ')}
+  ${workVideos(w, lang)}
   ${desc ? `<div class="work__desc sc-body">${paras(desc)}</div>` : ''}
   ${extra ? `<p class="work__extra soft">${t(extra)}</p>` : ''}
   ${revs.map((r) => reviewBlock(r, lang, 'quote quote--pull')).join('')}

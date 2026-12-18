@@ -1,7 +1,8 @@
 {
   "generated_from": [
     "live-content-2026-12-13.json",
-    "content-dec-2026.sql"
+    "content-dec-2026.sql",
+    "content-dec-2026-b.sql"
   ],
   "settings": {
     "id": 1,
@@ -23,7 +24,7 @@
     "teaching_pl": "Alina uczy gry na akordeonie, gry na pianinie oraz kompozycji muzycznej.",
     "teaching_en": "Alina teaches accordion, piano and music composition.",
     "youtube": "https://www.youtube.com/@alinadziecio3205",
-    "updated_at": "2026-12-17T17:30:18.914Z"
+    "updated_at": "2026-12-18T08:36:41.315Z"
   },
   "works": [
     {
@@ -52,7 +53,7 @@
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=EkQ2uxPLWZY",
       "created_at": "2026-11-10T12:10:19.649Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "79064aeb-f0ee-4a10-9414-197574b55955",
@@ -80,7 +81,7 @@
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=Nyh1U1KuYUo",
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "22da77f0-635e-4ded-9103-ad78cf55fdec",
@@ -108,7 +109,7 @@
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=M7TfdKajtKI",
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "231634b1-f7bd-428f-9847-e870287e4496",
@@ -136,7 +137,7 @@
       "score_url": null,
       "video_url": null,
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "7eaccef2-b62d-4236-a867-b123b8d9b2d7",
@@ -164,7 +165,7 @@
       "score_url": null,
       "video_url": null,
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "fad51ad3-7b36-4d98-aa3e-a4967f170f8a",
@@ -192,7 +193,7 @@
       "score_url": null,
       "video_url": null,
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "71d84deb-e7c2-49a1-bd86-747367c9f8e3",
@@ -220,7 +221,7 @@
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=L0vp7md77fQ",
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "cb3e46bd-e195-48d6-af70-cf9b50cd64e7",
@@ -248,7 +249,7 @@
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=gY7kI0SrzTs",
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "e1652999-2816-418c-92b6-542719d67b83",
@@ -276,7 +277,7 @@
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=qtXjA9X2Vyc",
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "89050e1a-d6af-4d5c-9e02-8bf64244802d",
@@ -304,7 +305,7 @@
       "score_url": null,
       "video_url": null,
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "bdda3da0-cfca-4943-9d2d-c5bb2804a915",
@@ -332,10 +333,10 @@
       "score_url": null,
       "video_url": null,
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "9caf706f-1eda-40f6-b54f-a9144a719fdb",
+      "id": "dd148d62-f72e-4976-8386-d10e533fc96a",
       "slug": "synchronicznosci",
       "title": "Synchroniczności",
       "year": 2026,
@@ -358,12 +359,12 @@
       "image_url": null,
       "audio_url": null,
       "score_url": null,
-      "video_url": "https://www.youtube.com/watch?v=bMqYgiRaXNs",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "video_url": "https://www.youtube.com/watch?v=xefWcFwgE74",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.341Z"
     },
     {
-      "id": "5d7bb006-b6ad-4b9b-8c68-59ccbd905da3",
+      "id": "cbb4c2aa-e0cc-42d2-b12c-1bbb59297914",
       "slug": "swiatla-i-cienie",
       "title": "Światła i cienie",
       "year": 2026,
@@ -387,11 +388,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=8FNocxw8ySU&t=338s",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "dd1f93db-2893-40ff-85a0-1f0137884079",
+      "id": "d56b1ee2-8ac9-4a2b-a3b8-b92820bbdf16",
       "slug": "pancerz",
       "title": "Pancerz",
       "year": 2024,
@@ -415,11 +416,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=Ervp1uhOMD4",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "ac0ed123-2fb9-484c-be55-fa51a2fab19a",
+      "id": "8876d932-8ac3-493c-95d0-7a6ec96d43fc",
       "slug": "gorsetowanie",
       "title": "GorSETowanie",
       "year": 2024,
@@ -443,11 +444,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=pQKaPUgJDjA&t=3746s",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "fb94ba6c-d2bc-4db1-a11f-292cca0bec36",
+      "id": "faf6ddef-e1f6-4dc4-8b6a-05628a68e63b",
       "slug": "neuroses",
       "title": "Neuroses",
       "year": 2024,
@@ -471,11 +472,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=9SIyrY_Hn38",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "a75c8bb2-c2ea-453b-b9b2-2c8ca1049ccc",
+      "id": "e6a0f8bb-442f-4f33-8f12-d7e9a35998ce",
       "slug": "the-soul-of-the-machine",
       "title": "The soul of the machine",
       "year": 2022,
@@ -499,11 +500,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=FXfeKZzWYr8",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "e06beede-b337-42fe-9b00-2025554024c4",
+      "id": "8ea9cb2b-624a-4d66-b2a3-73993306d134",
       "slug": "in-trance",
       "title": "In Trance",
       "year": 2022,
@@ -527,11 +528,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=V-A-RfTkA_U",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "e02ff854-30ed-4a95-af14-8f521dd413be",
+      "id": "bec0ff6c-6034-4844-a89d-dba7267b0909",
       "slug": "anhalonium",
       "title": "Anhalonium",
       "year": 2022,
@@ -555,11 +556,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=byZQ3K5rO5M&t=9837s",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "7cdae1e8-9eed-4013-b2ee-4383e3ba36d0",
+      "id": "3bbb0a0d-abd8-466d-90ef-703a896b6e9c",
       "slug": "hues",
       "title": "Hues",
       "year": 2021,
@@ -583,11 +584,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=nWJOWy-_Og0&t=784s",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "21491e95-2311-48ae-a604-c9d29bd96701",
+      "id": "e3bad426-398f-45ba-b8ad-9e2fac638294",
       "slug": "secco",
       "title": "Secco",
       "year": 2020,
@@ -611,11 +612,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=Kx1xbRyVITk&t=4630s",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "e077c916-382b-4fd5-9dc4-4df29a970562",
+      "id": "2046d512-36e3-4987-8bb4-862c0c784748",
       "slug": "anima-vs-animus-2",
       "title": "Anima vs. Animus 2",
       "year": 2026,
@@ -639,11 +640,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "984d6c83-4813-4a7e-ad6c-e4445ee49419",
+      "id": "5a9b5d12-f37e-4833-b44a-8cc8f1cc0164",
       "slug": "double-bind",
       "title": "Double bind",
       "year": 2026,
@@ -667,11 +668,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "8c440cce-acec-4f77-9926-ee47494fc01c",
+      "id": "94a5a395-2a7e-470d-88f7-bb9582df2dcf",
       "slug": "x1-x8",
       "title": "X1-X8",
       "year": 2026,
@@ -695,11 +696,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "a38c3c4b-fa07-44ff-9a19-e14de4262c13",
+      "id": "5c1878ce-dd3d-427f-9f4a-9476765e41ad",
       "slug": "anima-vs-animus",
       "title": "Anima vs. Animus",
       "year": 2025,
@@ -723,11 +724,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "2a6dfd60-7e4e-42e4-ad71-81cf33a88857",
+      "id": "eaa04983-3d36-4cf3-99f1-94913f96cfdb",
       "slug": "impulsy",
       "title": "Impulsy",
       "year": 2025,
@@ -751,11 +752,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "2aa05736-7664-45ef-a14a-b04bbf878c6b",
+      "id": "c5eb804b-3e51-42f0-81d3-f4b6392e1e61",
       "slug": "paragnomen",
       "title": "Paragnomen",
       "year": 2025,
@@ -779,11 +780,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "4e4e02c9-2e3a-491a-aae9-5b9802df0615",
+      "id": "7a7a96f1-ca8f-40a0-ac32-b4b291dd87ea",
       "slug": "kanalowe",
       "title": "kanałowe",
       "year": 2025,
@@ -807,11 +808,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "0dbd3331-e8cd-417e-bafd-8bb0b37549bf",
+      "id": "9a52019a-d995-412f-8ad7-9f5c37d0c756",
       "slug": "procesy-w-czterech-fazach",
       "title": "Procesy w czterech fazach",
       "year": 2024,
@@ -835,11 +836,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "74f9521b-1068-410a-96ec-87db3e101a43",
+      "id": "43034bca-e8bf-4448-974f-a28cd7c5c1cc",
       "slug": "repeat",
       "title": "Repeat",
       "year": 2024,
@@ -863,11 +864,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "be7b6bda-ac4a-44e7-98e3-479d67b749d8",
+      "id": "c6bfa765-6bd8-4735-b1c2-9c88baecd1b3",
       "slug": "impresja",
       "title": "Impresja",
       "year": 2023,
@@ -891,11 +892,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "4df29316-dc35-408e-8e41-edd1042aa485",
+      "id": "94f21967-baa4-4a74-bdae-d2a39356f523",
       "slug": "perspektywy",
       "title": "Perspektywy",
       "year": 2023,
@@ -919,11 +920,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "75eeecd5-dd34-4e13-963c-9539c96dabc9",
+      "id": "c0b0ece3-3c96-49b8-ba39-8168d3c11ad5",
       "slug": "sewan",
       "title": "Sewan",
       "year": 2023,
@@ -947,11 +948,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "3339ed1d-cee0-4d54-92a9-f40198c4b633",
+      "id": "7407a6c0-08fe-4884-8bce-00204afac6e4",
       "slug": "sonata",
       "title": "Sonata",
       "year": 2023,
@@ -960,7 +961,7 @@
       "sort": 100,
       "featured": false,
       "published": true,
-      "catalog_only": true,
+      "catalog_only": false,
       "forces_pl": "fortepian i elektronika",
       "forces_en": "piano and electronics",
       "description_pl": null,
@@ -974,12 +975,12 @@
       "image_url": null,
       "audio_url": null,
       "score_url": null,
-      "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "video_url": "https://www.youtube.com/watch?v=7JpzkKjbPCg",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.341Z"
     },
     {
-      "id": "ad1ab89d-4747-43ec-84d3-16419551cb19",
+      "id": "82f89e6a-25e4-4fa5-9605-97a0bed334b6",
       "slug": "deformed-points",
       "title": "Deformed Points",
       "year": 2022,
@@ -1003,11 +1004,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "6d19c374-afeb-401f-ba03-6334d4de953b",
+      "id": "9edd72ba-7949-4f52-a136-d7823e8ecb5b",
       "slug": "from-the-earth",
       "title": "From the Earth",
       "year": 2022,
@@ -1031,11 +1032,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "f3d7bcf9-962b-4ea9-96d4-f5eb785bdb02",
+      "id": "576f8ee1-55ff-48b9-9558-9acde42717d2",
       "slug": "insomnia",
       "title": "Insomnia",
       "year": 2022,
@@ -1059,11 +1060,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "0d9add51-4330-435a-b79c-dabc6d2a40e9",
+      "id": "9e73275c-2661-4efe-bcf7-0f50591e97c8",
       "slug": "lethargy",
       "title": "Lethargy",
       "year": 2022,
@@ -1087,11 +1088,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "8fc74216-8ad8-4b37-be3c-82aa8124706c",
+      "id": "72a82900-e86a-4a7e-9d11-f42e9c5b7c15",
       "slug": "one-flew-over-the-nest",
       "title": "One Flew Over the Nest",
       "year": 2022,
@@ -1115,11 +1116,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "ab17ccd5-2103-479b-8920-c4ba61727995",
+      "id": "e495d8b9-2aac-40e1-bfa1-c3b60906c81c",
       "slug": "ritual",
       "title": "Ritual",
       "year": 2022,
@@ -1143,11 +1144,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "6730673b-9952-4133-805e-310ba2b3a17b",
+      "id": "e2c86932-c8a7-4c15-8ab0-94ca71b40bd4",
       "slug": "gansemerneriebe",
       "title": "Gansemerneriebe",
       "year": 2021,
@@ -1171,11 +1172,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "42ed3f11-df29-443c-b672-8dbb09127d91",
+      "id": "623ba4df-3db7-4e55-a5d2-393cdf11ec91",
       "slug": "points",
       "title": "Points",
       "year": 2021,
@@ -1199,11 +1200,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "694af848-d7e1-4e5b-8e37-142dc30f8bd9",
+      "id": "ab5833ff-01df-4fa3-afee-f80f1a4d402d",
       "slug": "schizis",
       "title": "Schizis",
       "year": 2021,
@@ -1227,11 +1228,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "5d2ec38c-32ac-46c0-be36-ed28c9d37fdc",
+      "id": "7403dd34-3321-456b-b3af-a47340ad8ee8",
       "slug": "the-key-game",
       "title": "The Key game",
       "year": 2021,
@@ -1255,11 +1256,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "4105ab0e-5717-400b-914b-3598d12f20cb",
+      "id": "5e024160-f428-4e94-941c-a9bc9919e05e",
       "slug": "three-pieces-for-multipercussion",
       "title": "Three pieces for multipercussion",
       "year": 2021,
@@ -1283,11 +1284,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "a3655ff9-db76-4cf9-9378-a62b8b763c12",
+      "id": "1413d4f6-1c44-4297-b1d5-8a462183c745",
       "slug": "station-5",
       "title": "Station 5",
       "year": 2020,
@@ -1311,11 +1312,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "469accbb-91df-4573-a056-4098dfe5053e",
+      "id": "a003a5d4-83c7-4e78-a3b4-e288b2c3fc59",
       "slug": "piesn-o-pogrzebie",
       "title": "Pieśń o pogrzebie",
       "year": 2019,
@@ -1339,11 +1340,11 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "b8f7a79d-03e9-4a52-8598-cbf1fe9bc06e",
+      "id": "c4af753c-d5f2-4ba7-9e75-28e97250495f",
       "slug": "tenebris",
       "title": "Tenebris",
       "year": 2018,
@@ -1367,8 +1368,8 @@
       "audio_url": null,
       "score_url": null,
       "video_url": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     }
   ],
   "recordings": [
@@ -1387,6 +1388,23 @@
       "description_en": "",
       "created_at": "2026-11-10T12:23:07.670Z",
       "updated_at": "2026-11-10T12:23:07.670Z",
+      "work_slug": "loops"
+    },
+    {
+      "id": "a74820eb-ddc9-4cf9-aea6-49bebe57b3a8",
+      "title": "Loops",
+      "kind": "video",
+      "embed_url": "https://www.youtube.com/watch?v=nDC1q_6Bruk",
+      "file_url": null,
+      "work_id": "71d84deb-e7c2-49a1-bd86-747367c9f8e3",
+      "sort": 1,
+      "featured": false,
+      "published": true,
+      "performers": "Dmochowski/Wajdzik Duo: Kamil Dmochowski, Józef Wajdzik",
+      "description_pl": "Konkurs Akordeonowy im. Andrzeja Krzanowskiego, Czechowice-Dziedzice, 3.10.2026. Duet otrzymał II nagrodę.",
+      "description_en": "Andrzej Krzanowski Accordion Competition, Czechowice-Dziedzice, 3.10.2026. The duo won Second Prize.",
+      "created_at": "2026-12-18T08:36:41.341Z",
+      "updated_at": "2026-12-18T08:36:41.341Z",
       "work_slug": "loops"
     },
     {
@@ -1458,41 +1476,41 @@
       "work_slug": "change"
     },
     {
-      "id": "50e1fa56-8136-4a46-9440-5e3d9a0b0890",
+      "id": "5dbd202f-5ce0-4b72-b92e-2471689d16ca",
       "title": "Synchroniczności",
       "kind": "video",
-      "embed_url": "https://www.youtube.com/watch?v=bMqYgiRaXNs",
+      "embed_url": "https://www.youtube.com/watch?v=xefWcFwgE74",
       "file_url": null,
-      "work_id": "9caf706f-1eda-40f6-b54f-a9144a719fdb",
+      "work_id": "dd148d62-f72e-4976-8386-d10e533fc96a",
       "sort": 10,
       "featured": false,
       "published": true,
       "performers": "Michał Bień, Krzysztof Madyda",
       "description_pl": null,
       "description_en": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.341Z",
       "work_slug": "synchronicznosci"
     },
     {
-      "id": "95f20279-25f2-45d0-953d-a6111d39b2d7",
+      "id": "32310b54-b405-4599-b400-a8a6c730e65a",
       "title": "Światła i cienie",
       "kind": "video",
       "embed_url": "https://www.youtube.com/watch?v=8FNocxw8ySU&t=338s",
       "file_url": null,
-      "work_id": "5d7bb006-b6ad-4b9b-8c68-59ccbd905da3",
+      "work_id": "cbb4c2aa-e0cc-42d2-b12c-1bbb59297914",
       "sort": 11,
       "featured": false,
       "published": true,
       "performers": "Jan Chłap, Józef Wajdzik",
       "description_pl": null,
       "description_en": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "work_slug": "swiatla-i-cienie"
     },
     {
-      "id": "92d4282b-e3d9-4ec9-98af-75b53a705445",
+      "id": "d6ac4a31-c54f-4c95-8345-67748d60cef5",
       "title": "Koncentrat elektrycznego myślenia",
       "kind": "video",
       "embed_url": "https://www.youtube.com/watch?v=qtXjA9X2Vyc",
@@ -1504,148 +1522,148 @@
       "performers": "PółChór, Karol Knapiński",
       "description_pl": null,
       "description_en": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "work_slug": "koncentrat-elektrycznego-myslenia"
     },
     {
-      "id": "bb5f4d68-d192-4aa4-a4c1-4c3c5434ac09",
+      "id": "9e446fcb-4af4-440c-9531-cf8d166503b5",
       "title": "Neuroses",
       "kind": "video",
       "embed_url": "https://www.youtube.com/watch?v=9SIyrY_Hn38",
       "file_url": null,
-      "work_id": "fb94ba6c-d2bc-4db1-a11f-292cca0bec36",
+      "work_id": "faf6ddef-e1f6-4dc4-8b6a-05628a68e63b",
       "sort": 13,
       "featured": false,
       "published": true,
       "performers": "TriOssia",
       "description_pl": null,
       "description_en": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "work_slug": "neuroses"
     },
     {
-      "id": "3a33d5ac-29f5-4faf-92cb-593819e8dad6",
+      "id": "884ef437-8e9d-40f2-a9be-d10940a7c83b",
       "title": "Pancerz",
       "kind": "video",
       "embed_url": "https://www.youtube.com/watch?v=Ervp1uhOMD4",
       "file_url": null,
-      "work_id": "dd1f93db-2893-40ff-85a0-1f0137884079",
+      "work_id": "d56b1ee2-8ac9-4a2b-a3b8-b92820bbdf16",
       "sort": 14,
       "featured": false,
       "published": true,
       "performers": "Alina Dzięcioł",
       "description_pl": null,
       "description_en": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "work_slug": "pancerz"
     },
     {
-      "id": "8dc0647b-c550-4e4d-b6f6-75e419353a14",
+      "id": "5a4ce5e7-3f2b-40b2-ab51-243e4b1329d8",
       "title": "GorSETowanie",
       "kind": "video",
       "embed_url": "https://www.youtube.com/watch?v=pQKaPUgJDjA&t=3746s",
       "file_url": null,
-      "work_id": "ac0ed123-2fb9-484c-be55-fa51a2fab19a",
+      "work_id": "8876d932-8ac3-493c-95d0-7a6ec96d43fc",
       "sort": 15,
       "featured": false,
       "published": true,
       "performers": "Alicja Turowska, Alina Dzięcioł",
       "description_pl": null,
       "description_en": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "work_slug": "gorsetowanie"
     },
     {
-      "id": "82ea1885-ff12-4b4e-ae95-513979de1723",
+      "id": "b742c176-eb19-49b7-9862-39f87cffebab",
       "title": "The soul of the machine",
       "kind": "video",
       "embed_url": "https://www.youtube.com/watch?v=FXfeKZzWYr8",
       "file_url": null,
-      "work_id": "a75c8bb2-c2ea-453b-b9b2-2c8ca1049ccc",
+      "work_id": "e6a0f8bb-442f-4f33-8f12-d7e9a35998ce",
       "sort": 16,
       "featured": false,
       "published": true,
       "performers": "Piotr Bywales, zespół / ensemble",
       "description_pl": null,
       "description_en": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "work_slug": "the-soul-of-the-machine"
     },
     {
-      "id": "91eb7c70-f3cd-4d2a-adc1-5014906177b3",
+      "id": "0f20a0bc-ec0d-41f4-b95f-c955c026769d",
       "title": "In Trance",
       "kind": "video",
       "embed_url": "https://www.youtube.com/watch?v=V-A-RfTkA_U",
       "file_url": null,
-      "work_id": "e06beede-b337-42fe-9b00-2025554024c4",
+      "work_id": "8ea9cb2b-624a-4d66-b2a3-73993306d134",
       "sort": 17,
       "featured": false,
       "published": true,
       "performers": "New Accordion Quintet",
       "description_pl": null,
       "description_en": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "work_slug": "in-trance"
     },
     {
-      "id": "e0db0efb-b4cb-449b-a51c-48a304c89cef",
+      "id": "83cefdeb-796f-4080-b4a4-56485a58902a",
       "title": "Anhalonium",
       "kind": "video",
       "embed_url": "https://www.youtube.com/watch?v=byZQ3K5rO5M&t=9837s",
       "file_url": null,
-      "work_id": "e02ff854-30ed-4a95-af14-8f521dd413be",
+      "work_id": "bec0ff6c-6034-4844-a89d-dba7267b0909",
       "sort": 18,
       "featured": false,
       "published": true,
       "performers": "Batycki/Palmowski Duo",
       "description_pl": null,
       "description_en": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "work_slug": "anhalonium"
     },
     {
-      "id": "6e12d782-5239-4c62-8286-49e60d8e0eab",
+      "id": "8e5bfa45-0c33-4dd1-ad3c-c0a00fcbe325",
       "title": "Hues",
       "kind": "video",
       "embed_url": "https://www.youtube.com/watch?v=nWJOWy-_Og0&t=784s",
       "file_url": null,
-      "work_id": "7cdae1e8-9eed-4013-b2ee-4383e3ba36d0",
+      "work_id": "3bbb0a0d-abd8-466d-90ef-703a896b6e9c",
       "sort": 19,
       "featured": false,
       "published": true,
       "performers": "Kinga Kubiak, Karol Knapiński",
       "description_pl": null,
       "description_en": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "work_slug": "hues"
     },
     {
-      "id": "1b87d264-c481-410e-b818-1105d5d36383",
+      "id": "6bb2c663-5789-47ad-95dd-acd8fcfb5406",
       "title": "Secco",
       "kind": "video",
       "embed_url": "https://www.youtube.com/watch?v=Kx1xbRyVITk&t=4630s",
       "file_url": null,
-      "work_id": "21491e95-2311-48ae-a604-c9d29bd96701",
+      "work_id": "e3bad426-398f-45ba-b8ad-9e2fac638294",
       "sort": 20,
       "featured": false,
       "published": true,
       "performers": "Piotr Zawadzki, Piotr Thieu Quang, Mateusz Sowa, Krzysztof Galbarczyk",
       "description_pl": null,
       "description_en": null,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "work_slug": "secco"
     },
     {
-      "id": "2311460c-6988-466b-9a17-e8cf1501bd99",
+      "id": "5abf3b05-9372-425d-be69-444a29476244",
       "title": "Nowa Polska: Alina Dzięcioł",
       "kind": "radio",
       "embed_url": "https://www.polskieradio.pl/dwojka/audycje/nowa-polska,8315/odcinek/alina-dzieciol-kompozytorski-talent-szlifowany-pod-okiem-agaty-zubel,2220d466-c2e5-477c-bc13-107730d7c897",
@@ -1657,8 +1675,8 @@
       "performers": "Polskie Radio Dwójka",
       "description_pl": "„Alina Dzięcioł: kompozytorski talent szlifowany pod okiem Agaty Zubel”. Audycja Ewy Szczecińskiej z rozmową z kompozytorką.",
       "description_en": "„Alina Dzięcioł: a compositional talent honed under Agata Zubel”. Radio programme by Ewa Szczecińska with an interview with the composer (in Polish).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "work_slug": null
     }
   ],
@@ -1685,7 +1703,7 @@
       "date": "2026-06-28"
     },
     {
-      "id": "1ef8ad02-dd42-4087-b6ba-e1f3f7a67424",
+      "id": "ce8a47da-de35-4bff-9ace-3a7e219516e7",
       "event_date": "2026-09-28T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -1701,34 +1719,13 @@
       "title_en": "„Rdza” for quarter-tone accordion",
       "description_pl": "Józef Wajdzik (akordeon ćwierćtonowy).",
       "description_en": "Józef Wajdzik (quarter-tone accordion).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-09-28"
     },
     {
-      "id": "d73439c3-8b84-4ea0-8564-53ee2a479999",
+      "id": "32c02b4d-ffe5-4bff-8ec0-fe6efbae2f88",
       "event_date": "2026-10-02T00:00:00.000Z",
-      "event_time": null,
-      "archived": false,
-      "published": true,
-      "city": "Czechowice-Dziedzice",
-      "country": "Polska",
-      "venue": "Konkurs Akordeonowy im. Andrzeja Krzanowskiego, Alkagran",
-      "link": null,
-      "poster_url": null,
-      "role_pl": "Kompozycja",
-      "role_en": "Composition",
-      "title_pl": "„Loops” na dwa akordeony",
-      "title_en": "„Loops” for two accordions",
-      "description_pl": "Dmochowski/Wajdzik Duo: Kamil Dmochowski, Józef Wajdzik (akordeony). Duet otrzymał II nagrodę.",
-      "description_en": "Dmochowski/Wajdzik Duo: Kamil Dmochowski, Józef Wajdzik (accordions). The duo won Second Prize.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
-      "date": "2026-10-02"
-    },
-    {
-      "id": "edc2af99-a929-40b1-a617-e47e5b21e406",
-      "event_date": "2026-10-03T00:00:00.000Z",
       "event_time": null,
       "archived": false,
       "published": true,
@@ -1743,12 +1740,33 @@
       "title_en": "„Anhalonium” for clarinet and accordion",
       "description_pl": "Batycki/Palmowski Duo: Kacper Batycki (akordeon), Adrian Palmowski (klarnet). Duet otrzymał I nagrodę.",
       "description_en": "Batycki/Palmowski Duo: Kacper Batycki (accordion), Adrian Palmowski (clarinet). The duo won First Prize.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.341Z",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "b29cb92f-5b2c-43d7-83a9-586f533a5ffe",
+      "event_date": "2026-10-03T00:00:00.000Z",
+      "event_time": null,
+      "archived": false,
+      "published": true,
+      "city": "Czechowice-Dziedzice",
+      "country": "Polska",
+      "venue": "Konkurs Akordeonowy im. Andrzeja Krzanowskiego, Alkagran",
+      "link": null,
+      "poster_url": null,
+      "role_pl": "Kompozycja",
+      "role_en": "Composition",
+      "title_pl": "„Loops” na dwa akordeony",
+      "title_en": "„Loops” for two accordions",
+      "description_pl": "Dmochowski/Wajdzik Duo: Kamil Dmochowski, Józef Wajdzik (akordeony). Duet otrzymał II nagrodę.",
+      "description_en": "Dmochowski/Wajdzik Duo: Kamil Dmochowski, Józef Wajdzik (accordions). The duo won Second Prize.",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.341Z",
       "date": "2026-10-03"
     },
     {
-      "id": "50f08465-da18-4db8-9e0a-cee78d65df75",
+      "id": "fe352655-5e74-413c-b50f-e5052df63702",
       "event_date": "2026-10-06T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -1764,12 +1782,12 @@
       "title_en": "„Rdza” for quarter-tone accordion",
       "description_pl": "Józef Wajdzik (akordeon ćwierćtonowy).",
       "description_en": "Józef Wajdzik (quarter-tone accordion).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-10-06"
     },
     {
-      "id": "59930675-9229-413b-bb16-98fac3785d38",
+      "id": "4da4a4ab-c4db-4f02-86f8-3b762d6bd967",
       "event_date": "2026-10-08T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -1785,12 +1803,12 @@
       "title_en": "„Rdza” for quarter-tone accordion",
       "description_pl": "Józef Wajdzik (akordeon ćwierćtonowy).",
       "description_en": "Józef Wajdzik (quarter-tone accordion).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-10-08"
     },
     {
-      "id": "96645215-f596-4827-be0c-f1535ba9878a",
+      "id": "130ec30a-51d3-456e-9221-5298c790ca67",
       "event_date": "2026-10-10T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -1806,12 +1824,12 @@
       "title_en": "„Anima vs. Animus 2” for trombone and electronics, world premiere",
       "description_pl": "Wojciech Jeliński (puzon), Mateusz Ryczek (elektronika).",
       "description_en": "Wojciech Jeliński (trombone), Mateusz Ryczek (electronics).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-10-10"
     },
     {
-      "id": "4c4ffc55-48f1-4a1c-99a3-b3127a750aff",
+      "id": "79a02186-1ff6-42fb-8903-3fe7cab8c616",
       "event_date": "2026-10-12T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -1827,12 +1845,12 @@
       "title_en": "„Change” for vibraphone and marimba",
       "description_pl": "SautiDuo: Magdalena Myrczik, David Almargo.",
       "description_en": "SautiDuo: Magdalena Myrczik, David Almargo.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-10-12"
     },
     {
-      "id": "432c2aca-30ff-4fd6-89ff-8cfbed4cc2a3",
+      "id": "ecae01c5-37d8-413e-8568-81960a91646e",
       "event_date": "2026-10-13T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -1848,8 +1866,8 @@
       "title_en": "„Synchroniczności” for cello and accordion, world premiere",
       "description_pl": "Michał Bień (wiolonczela), Krzysztof Madyda (akordeon).",
       "description_en": "Michał Bień (cello), Krzysztof Madyda (accordion).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-10-13"
     },
     {
@@ -1916,7 +1934,7 @@
       "date": "2026-10-18"
     },
     {
-      "id": "2b49d71a-6fe0-4efd-9a3f-bf4a48093751",
+      "id": "9e12caed-abee-4db2-9f06-ecedd8d89daf",
       "event_date": "2026-10-23T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -1932,12 +1950,12 @@
       "title_en": "„Repeat” for organ and MIDI organ",
       "description_pl": "Jan Przegendza (organy), Maciej Michaluk (elektronika).",
       "description_en": "Jan Przegendza (organ), Maciej Michaluk (electronics).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-10-23"
     },
     {
-      "id": "c0a59d49-0161-4c9d-bc60-2d61c698a5d3",
+      "id": "b8789ea9-06f7-4c28-b987-36ab59c4c499",
       "event_date": "2026-10-31T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -1953,12 +1971,12 @@
       "title_en": "„Światła i cienie” for flute and accordion, world premiere",
       "description_pl": "Chłap & Wajdzik Duo: Jan Chłap (flet), Józef Wajdzik (akordeon).",
       "description_en": "Chłap & Wajdzik Duo: Jan Chłap (flute), Józef Wajdzik (accordion).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-10-31"
     },
     {
-      "id": "c5fd17cf-3823-48d8-beec-dd8cd9241087",
+      "id": "78cfb246-8cda-420e-8ee6-57392929d74c",
       "event_date": "2026-11-06T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -1974,12 +1992,12 @@
       "title_en": "„Change” for vibraphone and marimba",
       "description_pl": "SautiDuo: Magdalena Myrczik, David Almargo.",
       "description_en": "SautiDuo: Magdalena Myrczik, David Almargo.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-11-06"
     },
     {
-      "id": "b5874a0b-d465-42be-a938-ee00a7268939",
+      "id": "9b8b74a7-f537-4d80-b495-72e82163892c",
       "event_date": "2026-11-12T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -1995,8 +2013,8 @@
       "title_en": "„Change” for vibraphone and marimba",
       "description_pl": "SautiDuo: Magdalena Myrczik, David Almargo.",
       "description_en": "SautiDuo: Magdalena Myrczik, David Almargo.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-11-12"
     },
     {
@@ -2063,7 +2081,7 @@
       "date": "2026-11-28"
     },
     {
-      "id": "44859699-0eb4-4be1-b2d0-8dad1a886586",
+      "id": "5dbe1d8b-2fb9-4143-8892-16fc675f98a1",
       "event_date": "2026-12-13T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -2079,12 +2097,12 @@
       "title_en": "6th conducting workshop with Marin Alsop",
       "description_pl": "Fragmenty utworów powstałych na zamówienie NOSPR w ramach programu composer.pl.",
       "description_en": "Excerpts from works commissioned by NOSPR through the composer.pl programme.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-12-13"
     },
     {
-      "id": "ad847925-27ce-49f8-9da7-334c5e36219a",
+      "id": "8bfd21a6-8471-48a0-89a9-ae5745ee2d9b",
       "event_date": "2026-12-18T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -2100,12 +2118,12 @@
       "title_en": "Album release featuring two works by Alina Dzięcioł",
       "description_pl": "",
       "description_en": "",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-12-18"
     },
     {
-      "id": "102ccbea-d86e-4076-a5cf-3416954df97e",
+      "id": "2aa815ee-fcba-4a47-bbe3-72efd1d5ab03",
       "event_date": "2027-01-03T00:00:00.000Z",
       "event_time": "15:00",
       "archived": false,
@@ -2121,12 +2139,12 @@
       "title_en": "Bajki z Królestwa Lailonii",
       "description_pl": "Spektakl w reżyserii Karola Bijaty, inspirowany utworami Leszka Kołakowskiego.",
       "description_en": "Directed by Karol Bijata, inspired by the writings of Leszek Kołakowski.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-01-03"
     },
     {
-      "id": "98b8d4fb-ca9f-4938-8a77-5ed3cc87c274",
+      "id": "d49b8476-3143-4150-89e7-64518647604b",
       "event_date": "2027-01-09T00:00:00.000Z",
       "event_time": "10:00",
       "archived": false,
@@ -2142,12 +2160,12 @@
       "title_en": "Bajki z Królestwa Lailonii",
       "description_pl": "Spektakl w reżyserii Karola Bijaty, inspirowany utworami Leszka Kołakowskiego.",
       "description_en": "Directed by Karol Bijata, inspired by the writings of Leszek Kołakowski.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-01-09"
     },
     {
-      "id": "1a1ce628-473b-4fe6-a809-91b9bbad845e",
+      "id": "833d9e52-3e06-46ed-ab95-c09476161516",
       "event_date": "2027-01-09T00:00:00.000Z",
       "event_time": "15:00",
       "archived": false,
@@ -2163,12 +2181,12 @@
       "title_en": "Bajki z Królestwa Lailonii",
       "description_pl": "Spektakl w reżyserii Karola Bijaty, inspirowany utworami Leszka Kołakowskiego.",
       "description_en": "Directed by Karol Bijata, inspired by the writings of Leszek Kołakowski.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-01-09"
     },
     {
-      "id": "ecd6d24f-0ef0-4eff-a31e-ba4a3849caef",
+      "id": "db3feb84-23ae-4635-8677-410e575e0594",
       "event_date": "2027-01-10T00:00:00.000Z",
       "event_time": "10:00",
       "archived": false,
@@ -2184,12 +2202,12 @@
       "title_en": "Bajki z Królestwa Lailonii",
       "description_pl": "Spektakl w reżyserii Karola Bijaty, inspirowany utworami Leszka Kołakowskiego.",
       "description_en": "Directed by Karol Bijata, inspired by the writings of Leszek Kołakowski.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-01-10"
     },
     {
-      "id": "abab7d64-8d3a-44e1-97bc-f520553e5a4f",
+      "id": "dde5f95d-77c5-49cb-8061-5a4608364f31",
       "event_date": "2027-01-10T00:00:00.000Z",
       "event_time": "15:00",
       "archived": false,
@@ -2205,12 +2223,12 @@
       "title_en": "Bajki z Królestwa Lailonii",
       "description_pl": "Spektakl w reżyserii Karola Bijaty, inspirowany utworami Leszka Kołakowskiego.",
       "description_en": "Directed by Karol Bijata, inspired by the writings of Leszek Kołakowski.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-01-10"
     },
     {
-      "id": "601455c4-09c8-4750-8520-b636480e6ddd",
+      "id": "b6a776e6-c134-494a-a230-ec2b9dba02fd",
       "event_date": "2027-01-17T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -2226,12 +2244,12 @@
       "title_en": "„Double bind” for four voices, keyboard and two percussionists, world premiere",
       "description_pl": "SoloVoices i The Stone Alphabet.",
       "description_en": "SoloVoices and The Stone Alphabet.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-01-17"
     },
     {
-      "id": "20c8d097-eff0-4323-8ae5-b505387e75c2",
+      "id": "922a80b8-43ac-4f92-a3b9-dc053e5bd3a0",
       "event_date": "2027-02-26T00:00:00.000Z",
       "event_time": "18:00",
       "archived": false,
@@ -2247,12 +2265,12 @@
       "title_en": "Marilyn Monroe (plays Chekhov tonight)",
       "description_pl": "Reżyseria i opracowanie tekstu: Karol Bijata. Obsada: Agnieszka Różańska, Przemysław Śledź oraz Bartosz Włodarczyk (gościnnie na wideo).",
       "description_en": "Direction and text adaptation: Karol Bijata. Cast: Agnieszka Różańska, Przemysław Śledź and Bartosz Włodarczyk (guest, on video).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-02-26"
     },
     {
-      "id": "9e6dd838-ddc6-411b-b419-d9c5e59e64f1",
+      "id": "95b5486d-9ec5-4fd5-b339-0d383d5d21a8",
       "event_date": "2027-02-27T00:00:00.000Z",
       "event_time": "18:00",
       "archived": false,
@@ -2268,12 +2286,12 @@
       "title_en": "Marilyn Monroe (plays Chekhov tonight)",
       "description_pl": "Reżyseria i opracowanie tekstu: Karol Bijata. Obsada: Agnieszka Różańska, Przemysław Śledź oraz Bartosz Włodarczyk (gościnnie na wideo).",
       "description_en": "Direction and text adaptation: Karol Bijata. Cast: Agnieszka Różańska, Przemysław Śledź and Bartosz Włodarczyk (guest, on video).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-02-27"
     },
     {
-      "id": "2b284080-ae1a-4dfb-aeb5-d10aa42e2f9c",
+      "id": "aa43f95e-c578-4054-bbbd-37abb5a48981",
       "event_date": "2027-02-28T00:00:00.000Z",
       "event_time": "17:00",
       "archived": false,
@@ -2289,12 +2307,12 @@
       "title_en": "Marilyn Monroe (plays Chekhov tonight)",
       "description_pl": "Reżyseria i opracowanie tekstu: Karol Bijata. Obsada: Agnieszka Różańska, Przemysław Śledź oraz Bartosz Włodarczyk (gościnnie na wideo).",
       "description_en": "Direction and text adaptation: Karol Bijata. Cast: Agnieszka Różańska, Przemysław Śledź and Bartosz Włodarczyk (guest, on video).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-02-28"
     },
     {
-      "id": "3e0eba97-5801-4af6-b298-6887dcd20ea4",
+      "id": "5dc564b2-dc57-486b-9c3b-24c8e45862ab",
       "event_date": "2027-03-07T00:00:00.000Z",
       "event_time": null,
       "archived": false,
@@ -2310,12 +2328,12 @@
       "title_en": "„Utwór generatywny na 54 tokeny” for mixed choir, world premiere",
       "description_pl": "Camerata Silesia, Miłosz Bembinow (dyrygent). Obiekt tekstowy i jego koncepcja: Karol Bijata.",
       "description_en": "Camerata Silesia, Miłosz Bembinow (conductor). Text object and concept: Karol Bijata.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-03-07"
     },
     {
-      "id": "4974adb5-8ef8-4ae8-a114-2eee7adf9c8b",
+      "id": "bf1240c4-d754-49cc-bef0-0b66730d4721",
       "event_date": "2027-03-20T00:00:00.000Z",
       "event_time": "16:00",
       "archived": false,
@@ -2331,12 +2349,12 @@
       "title_en": "Marilyn Monroe (plays Chekhov tonight)",
       "description_pl": "Reżyseria i opracowanie tekstu: Karol Bijata. Obsada: Agnieszka Różańska, Przemysław Śledź oraz Bartosz Włodarczyk (gościnnie na wideo).",
       "description_en": "Direction and text adaptation: Karol Bijata. Cast: Agnieszka Różańska, Przemysław Śledź and Bartosz Włodarczyk (guest, on video).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-03-20"
     },
     {
-      "id": "78d9f1ad-2eba-469e-9ccc-75dd80410333",
+      "id": "0dca0b7a-ef82-42f0-8e20-03ec50c76c2c",
       "event_date": "2027-03-21T00:00:00.000Z",
       "event_time": "16:00",
       "archived": false,
@@ -2352,8 +2370,8 @@
       "title_en": "Marilyn Monroe (plays Chekhov tonight)",
       "description_pl": "Reżyseria i opracowanie tekstu: Karol Bijata. Obsada: Agnieszka Różańska, Przemysław Śledź oraz Bartosz Włodarczyk (gościnnie na wideo).",
       "description_en": "Direction and text adaptation: Karol Bijata. Cast: Agnieszka Różańska, Przemysław Śledź and Bartosz Włodarczyk (guest, on video).",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2027-03-21"
     }
   ],
@@ -2372,7 +2390,7 @@
       "updated_at": "2026-11-10T10:41:04.429Z"
     },
     {
-      "id": "314318e2-a3ee-4a48-82a8-7bc61e8f6e45",
+      "id": "8fe3ef70-394b-44b1-a503-9a9659abf2c0",
       "year": 2026,
       "sort": 5,
       "highlight": false,
@@ -2381,8 +2399,8 @@
       "title_en": "Laureate of the 1st edition of the CoCompose programme",
       "description_pl": "Instytut Adama Mickiewicza",
       "description_en": "Adam Mickiewicz Institute",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "45f566d7-8bfb-49c7-9f42-1ed5559bfd10",
@@ -2395,7 +2413,7 @@
       "description_pl": "Program Ministra Kultury i Dziedzictwa Narodowego za osiągnięcia artystyczne",
       "description_en": "Programme of the Minister of Culture and National Heritage for artistic achievement",
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "9e4cca38-010a-4b08-bbf8-1ea5e0cb4a37",
@@ -2424,7 +2442,7 @@
       "updated_at": "2026-11-10T10:41:04.429Z"
     },
     {
-      "id": "45c02f46-2d20-444d-933f-77b98262101d",
+      "id": "53f96025-e898-405f-a77c-f7bb08c54676",
       "year": 2021,
       "sort": 6,
       "highlight": false,
@@ -2433,11 +2451,11 @@
       "title_en": "Distinction",
       "description_pl": "Compositions for Human Rights, Wiedeń",
       "description_en": "Compositions for Human Rights, Vienna",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "1b078e16-56b5-4912-b608-6327e0ebddba",
+      "id": "78acdbab-a796-418e-8651-fe2bf0e28ca3",
       "year": 2021,
       "sort": 7,
       "highlight": false,
@@ -2446,8 +2464,8 @@
       "title_en": "Laureate of the 4th edition of the „Muzyka Naszych Czasów” programme",
       "description_pl": "",
       "description_en": "",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
       "id": "51f4dd06-114a-444e-bceb-afbdbb165592",
@@ -2463,7 +2481,7 @@
       "updated_at": "2026-11-10T10:41:04.429Z"
     },
     {
-      "id": "7cfc9b9e-4213-4146-8c18-5589a8f5d199",
+      "id": "010ed678-18d3-4c35-8b04-34ad4f6ade2a",
       "year": 2020,
       "sort": 8,
       "highlight": false,
@@ -2472,11 +2490,11 @@
       "title_en": "Third Prize",
       "description_pl": "XI Konkurs Kompozytorski im. Zygmunta Mycielskiego",
       "description_en": "11th Zygmunt Mycielski Composition Competition",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "baabb747-c269-4360-a0d4-a3d06760ba80",
+      "id": "3b65c9e0-b806-48e0-952c-e31ec4ad7646",
       "year": 2018,
       "sort": 9,
       "highlight": false,
@@ -2485,13 +2503,13 @@
       "title_en": "„Młoda Polska” scholarship",
       "description_pl": "Program Ministra Kultury i Dziedzictwa Narodowego za osiągnięcia artystyczne. Zdobywczyni blisko 50 nagród i wyróżnień na ogólnopolskich i międzynarodowych konkursach wykonawczych jako solistka i kameralistka.",
       "description_en": "Programme of the Minister of Culture and National Heritage for artistic achievement. Winner of nearly 50 prizes and distinctions at national and international performance competitions as a soloist and chamber musician.",
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     }
   ],
   "reviews": [
     {
-      "id": "fc2a10f7-b6a0-4a42-8ddb-f93fd5b4a76c",
+      "id": "865d7408-7576-4897-8b9f-c19f63af2f66",
       "quote_pl": "Młody artysta jako jedyny uczestnik wykorzystał w swoim programie akordeon ćwierćtonowy i napisane dla niego przez Alinę Dzięcioł bardzo efektowne dzieło – Rdza. W jego grze pasja, ogromne zaangażowanie zderzone jest z wrażliwością na detal.",
       "quote_en": "The young artist was the only participant to use a quarter-tone accordion in his programme, with a highly effective work written for him by Alina Dzięcioł: Rdza. In his playing, passion and great commitment meet a sensitivity to detail. (Translated from Polish.)",
       "author": "Elżbieta Rosińska",
@@ -2502,14 +2520,14 @@
       "work_id": "22da77f0-635e-4ded-9103-ad78cf55fdec",
       "published": true,
       "sort": 0,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2026-10-28",
       "work_slug": "rdza",
       "work_title": "Rdza"
     },
     {
-      "id": "4084d0ba-c95b-4216-9595-6a5a14a28c90",
+      "id": "863eb180-2e43-4959-bf37-7e08e8e6cd72",
       "quote_pl": "W pamięć zapadło również zamykające koncert Secco (godło TotoXro) na kwartet klarnetów. Kompozycję spajał motyw repetycji: szybkie powtórzenie dominantowych dysonansów z początku utworu, z czasem wyłaniało się w nowych wariantach, by pod koniec stać się przyczynkiem do obsesyjnego, zniekształconego kadencjonowania.",
       "quote_en": "Also memorable was Secco for clarinet quartet, which closed the concert. The piece was held together by a motif of repetition: the rapid reiteration of dominant dissonances from the opening gradually re-emerged in new variants, until towards the end it became the trigger for an obsessive, distorted cadencing. (Translated from Polish.)",
       "author": "Karolina Dąbek",
@@ -2517,11 +2535,11 @@
       "title": "Słuchanie w ciemno",
       "published_on": "2021-06-20T00:00:00.000Z",
       "url": "https://pisanezesluchu.pl/konce-konkurs-baird/",
-      "work_id": "21491e95-2311-48ae-a604-c9d29bd96701",
+      "work_id": "e3bad426-398f-45ba-b8ad-9e2fac638294",
       "published": true,
       "sort": 1,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z",
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z",
       "date": "2021-06-20",
       "work_slug": "secco",
       "work_title": "Secco"
@@ -2529,7 +2547,7 @@
   ],
   "theatre": [
     {
-      "id": "7063e1b6-5baf-4e43-bf20-f865b78eaec8",
+      "id": "d435dd2f-55a9-4cfa-9c85-1ad8d3375da2",
       "year": 2026,
       "title": "Bajki z Królestwa Lailonii",
       "director": "Karol Bijata",
@@ -2543,11 +2561,11 @@
       "link": "https://teatrminiatura.pl/r/bajki-z-krolestwa-lailonii-6/",
       "published": true,
       "sort": 4,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "978b6e65-5eab-4717-ba31-19df41dea6bf",
+      "id": "ec098fca-0245-4d62-ab33-5d2ac8e82207",
       "year": 2026,
       "title": "Marilyn Monroe (plays Chekhov tonight)",
       "director": "Karol Bijata",
@@ -2561,11 +2579,11 @@
       "link": "https://teatrnowy.pl/spektakle/marilyn-monroe-plays-chekhov-tonight/",
       "published": true,
       "sort": 3,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "92f5b469-af01-4ca4-845c-66465e4fb886",
+      "id": "960e2827-a88e-416b-aa4c-ffb4316e2d0b",
       "year": 2026,
       "title": "Mój niepokój ma przy sobie broń",
       "director": "Karol Bijata",
@@ -2579,11 +2597,11 @@
       "link": null,
       "published": true,
       "sort": 2,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "e67e4d56-30af-467e-97aa-69158dc3e571",
+      "id": "e56e4fa3-aba8-4ba8-92dd-14bd18f4030c",
       "year": 2025,
       "title": "Domek Wałmistrza. Remix",
       "director": "Karol Bijata",
@@ -2597,11 +2615,11 @@
       "link": null,
       "published": true,
       "sort": 1,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     },
     {
-      "id": "e905e0d3-b6fb-4daa-858e-a1848ad51f04",
+      "id": "4ac2eea5-1f77-466b-a2d1-d0eeb3d8867c",
       "year": 2024,
       "title": "Stłuc. Kręgosłup Tytanii Skrzydło",
       "director": "",
@@ -2615,8 +2633,8 @@
       "link": "https://www.youtube.com/watch?v=6QIWzXLX-_w",
       "published": true,
       "sort": 0,
-      "created_at": "2026-12-17T17:30:18.914Z",
-      "updated_at": "2026-12-17T17:30:18.914Z"
+      "created_at": "2026-12-18T08:36:41.315Z",
+      "updated_at": "2026-12-18T08:36:41.315Z"
     }
   ],
   "gallery": [

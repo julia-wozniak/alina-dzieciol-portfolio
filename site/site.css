@@ -340,7 +340,8 @@ a.cat__t:hover { color: var(--sc-accent); }
 .facts dd.yr { font-size: 1.8rem; line-height: 1; }
 .work__desc p { max-width: var(--sc-measure); }
 .work__extra { max-width: var(--sc-measure); font-size: var(--sc-t-sm); }
-.work__video { margin-top: var(--sc-7); }
+.work__video { margin: var(--sc-7) 0 0; }
+.work__vcap { display: grid; gap: var(--sc-1, .25rem); margin-top: var(--sc-3); font-size: var(--sc-t-sm); }
 .work__video + .work__desc { margin-top: var(--sc-7); }
 
 .about__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--sc-8); align-items: start; margin-bottom: var(--sc-9); }

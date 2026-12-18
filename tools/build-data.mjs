@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 const snap = JSON.parse(readFileSync(new URL('../live-content-2026-12-13.json', import.meta.url), 'utf8'));
 const decSql = readFileSync(new URL('../content-dec-2026.sql', import.meta.url), 'utf8');
+const decSqlB = readFileSync(new URL('../content-dec-2026-b.sql', import.meta.url), 'utf8');
 
 const db = new PGlite();
 
@@ -49,10 +50,11 @@ await load('events', snap.events);
 await load('awards', snap.awards);
 
 await db.exec(decSql);
+await db.exec(decSqlB);
 
 const q = async (sql) => (await db.query(sql)).rows;
 const out = {
-  generated_from: ['live-content-2026-12-13.json', 'content-dec-2026.sql'],
+  generated_from: ['live-content-2026-12-13.json', 'content-dec-2026.sql', 'content-dec-2026-b.sql'],
   settings: (await q('select * from site_settings'))[0],
   works: await q('select * from works where published order by featured desc, sort, year desc, title'),
   recordings: await q(`select r.*, w.slug as work_slug from recordings r left join works w on w.id = r.work_id where r.published order by r.sort, r.title`),
