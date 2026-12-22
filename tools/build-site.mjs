@@ -37,7 +37,7 @@ const STR = {
     role1: 'Kompozytorka', role2: 'Muzyka współczesna i elektronika',
     soundOn: 'Włącz dźwięk', soundOff: 'Wyłącz dźwięk', soundHint: 'Przesuń kursor nad pięciolinią',
     toCatalogue: 'Katalog utworów', toAbout: 'O artystce',
-    intro: 'Wprowadzenie',
+    intro: 'Wprowadzenie', railTop: 'Początek',
     peakTitle: 'Notacja, instrumenty akustyczne i elektronika',
     peakCaption: 'Partytura gra: nuty zapalają się pod głowicą odtwarzania, a na końcu przechodzą w przebieg fali dźwiękowej.',
     works: 'Wybrane kompozycje', allWorks: 'Wszystkie utwory i pełny katalog', recording: 'nagranie',
@@ -78,7 +78,7 @@ const STR = {
     role1: 'Composer', role2: 'Contemporary music and electronics',
     soundOn: 'Sound on', soundOff: 'Sound off', soundHint: 'Move the pointer over the staff',
     toCatalogue: 'Catalogue of works', toAbout: 'About Alina',
-    intro: 'Introduction',
+    intro: 'Introduction', railTop: 'Top',
     peakTitle: 'Notation, acoustic instruments and electronics',
     peakCaption: 'The score plays: notes light up under the playhead and finally turn into an electronic waveform.',
     works: 'Selected works', allWorks: 'All works and the complete catalogue', recording: 'recording',
@@ -391,12 +391,12 @@ ${bar(lang, '', 'home')}
 <nav class="rail" aria-label="${esc(S.indexLabel)}">
   <svg viewBox="0 0 28 220" aria-hidden="true"><g class="rail__staff">${[0, 1, 2, 3, 4].map((i) => `<line x1="${4 + i * 5}" x2="${4 + i * 5}" y1="0" y2="220"/>`).join('')}</g></svg>
   <ol>
-    <li><a href="#preludio" data-rail="preludio"><span class="vh">Preludio</span></a></li>
-    <li><a href="#andante" data-rail="andante"><span class="vh">Andante</span></a></li>
-    <li><a href="#maestoso" data-rail="maestoso"><span class="vh">Maestoso</span></a></li>
-    <li><a href="#notturno" data-rail="notturno"><span class="vh">Notturno</span></a></li>
-    <li><a href="#allegretto" data-rail="allegretto"><span class="vh">Allegretto</span></a></li>
-    <li><a href="#coda" data-rail="coda"><span class="vh">Coda</span></a></li>
+    <li><a href="#preludio" data-rail="preludio"><span class="vh">${esc(S.railTop)}</span></a></li>
+    <li><a href="#andante" data-rail="andante"><span class="vh">${esc(S.intro)}</span></a></li>
+    <li><a href="#maestoso" data-rail="maestoso"><span class="vh">${esc(S.awards)}</span></a></li>
+    <li><a href="#notturno" data-rail="notturno"><span class="vh">${esc(S.recordings)}</span></a></li>
+    <li><a href="#allegretto" data-rail="allegretto"><span class="vh">${esc(S.upcoming)}</span></a></li>
+    <li><a href="#coda" data-rail="coda"><span class="vh">${esc(S.nav.contact)}</span></a></li>
   </ol>
 </nav>
 
@@ -413,7 +413,7 @@ ${bar(lang, '', 'home')}
   ${credit(lang, CREDIT.hero, 'credit--hero')}
   <div class="hero__light" aria-hidden="true"></div>
   <div class="hero__copy" data-sc-parallax="-0.05">
-    <p class="hero__role"><span class="tempo">Preludio</span><span>${esc(S.role1)}</span><span>${esc(S.role2)}</span></p>
+    <p class="hero__role"><span>${esc(S.role1)}</span><span>${esc(S.role2)}</span></p>
     <h1 class="hero__name"><span class="hero__first">Alina</span> <span class="hero__last">Dzięcioł</span></h1>
     <p class="hero__lede">${t(L(st, 'hero_text', lang))}</p>
     <p class="hero__actions"><a class="ln" href="${href(lang, 'works/')}">${esc(S.toCatalogue)}</a>
@@ -436,7 +436,7 @@ ${bar(lang, '', 'home')}
 <section id="andante" class="andante" data-sc-act="flow" data-sc-drift="#121829">
   <img class="andante__plate" src="/assets/score-macro.webp" alt="" width="1600" height="1066" aria-hidden="true">
   <div class="andante__copy" data-sc-in data-sc-stagger="80">
-    <p class="tempo">Andante <span class="tempo__sub">${esc(S.intro)}</span></p>
+    <p class="tempo">${esc(S.intro)}</p>
     <p class="andante__text">${t(intro)}</p>
     <p><a class="ln" href="${href(lang, 'about/')}">${esc(S.toAbout)}</a></p>
   </div>
@@ -446,7 +446,7 @@ ${bar(lang, '', 'home')}
 <!-- MAESTOSO: the years stamp in one by one, once, when the section arrives (time-based, so it never outruns the reader) -->
 <section id="maestoso" class="awards sc-section" data-sc-act="flow" data-sc-drift="#141b2e">
   <div class="awards__stage sc-wrap">
-    <header class="sec-head"><p class="tempo">Maestoso</p><h2 class="sec-title">${esc(S.awards)}</h2></header>
+    <header class="sec-head"><h2 class="sec-title">${esc(S.awards)}</h2></header>
     <ol class="stamps" data-sc-in data-sc-stagger="80">
       ${hi.map((a, i) => `<li class="stamp">
         <span class="stamp__yr">${a.year}</span>
@@ -461,7 +461,7 @@ ${bar(lang, '', 'home')}
 <!-- SOTTO VOCE: press, set as a programme note -->
 <section class="press sc-section" data-sc-act="flow">
   <div class="sc-wrap">
-    <header class="sec-head"><p class="tempo">Sotto voce</p><h2 class="sec-title">${esc(S.press)}</h2></header>
+    <header class="sec-head"><h2 class="sec-title">${esc(S.press)}</h2></header>
     <div class="press__list" data-sc-in data-sc-stagger="80">
     ${D.reviews.map((r) => `<div class="press__item">${reviewBlock(r, lang)}</div>`).join('\n')}
     </div>
@@ -471,7 +471,6 @@ ${bar(lang, '', 'home')}
 <!-- NOTTURNO: recordings. Plain section head aligned to the content column; no photo band (the electronics photo moved to the contact page on 2026-12-17). -->
 <section id="notturno" class="notturno" data-sc-act="flow" data-sc-drift="#0b0f1b">
   <header class="sc-wrap sec-head notturno__head">
-    <p class="tempo">Notturno</p>
     <h2 class="sec-title">${esc(S.recordings)}</h2>
     <p class="sc-body">${esc(S.recLead)}</p>
   </header>
@@ -501,7 +500,7 @@ ${bar(lang, '', 'home')}
 <!-- ALLEGRETTO: events as concert-programme rows -->
 <section id="allegretto" class="events sc-section" data-sc-act="flow" data-sc-drift="#121829">
   <div class="sc-wrap">
-    <header class="sec-head"><p class="tempo">Allegretto</p><h2 class="sec-title">${esc(S.upcoming)}</h2></header>
+    <header class="sec-head"><h2 class="sec-title">${esc(S.upcoming)}</h2></header>
     <ol class="evs" data-sc-in data-sc-stagger="60">${ev.map((g) => eventRow(g, lang, true)).join('\n')}</ol>
     <p class="sec-more"><a class="ln" href="${href(lang, 'events/')}">${esc(S.allEvents)}</a></p>
   </div>
@@ -510,7 +509,6 @@ ${bar(lang, '', 'home')}
 <!-- CODA: the closing invitation. Last element; nothing moves after. -->
 <section id="coda" class="coda coda--home" data-sc-act="flow" data-sc-drift="#121829">
   <div class="coda__copy">
-    <p class="tempo">Coda</p>
     <h2 class="coda__title">${esc(S.codaTitle)}</h2>
     <p class="coda__act"><a class="cta" href="${href(lang, 'contact/')}">${esc(S.cta)}</a></p>
   </div>
@@ -549,7 +547,7 @@ ${scripts}
 function theatreBlock(lang) {
   const S = STR[lang];
   return `<section id="theatre" class="theatre block" aria-labelledby="theatre-h">
-    <header class="sec-head"><p class="tempo">Scena</p><h2 class="sec-title" id="theatre-h">${esc(S.theatre)}</h2></header>
+    <header class="sec-head"><h2 class="sec-title" id="theatre-h">${esc(S.theatre)}</h2></header>
     <ol class="plays" data-sc-in data-sc-stagger="70">
       ${D.theatre.map((p) => `<li class="play">
         <span class="yr">${p.year}</span>
@@ -590,7 +588,6 @@ function worksPage(lang) {
   };
   const body = `<div class="sc-wrap">
   <header class="page-head page-head--works">
-    <p class="tempo">Opus</p>
     <h1 class="page-title">${esc(S.nav.works)}</h1>
     <p class="sc-body soft works-lead">${esc(S.worksLead)}</p>
     <p class="works-jump"><a class="ln" href="#theatre">${esc(S.theatreLink)}</a></p>
@@ -675,7 +672,7 @@ function aboutPage(lang) {
   // paragraph 5 (index 4) is the festivals paragraph: the electronics photo sits beside it
   const portraitCredit = CREDIT.railing;
   const body = `<div class="sc-wrap about">
-  <header class="page-head"><p class="tempo">Ritratto</p><h1 class="page-title">${esc(S.aboutTitle)}</h1></header>
+  <header class="page-head"><h1 class="page-title">${esc(S.aboutTitle)}</h1></header>
   <div class="about__grid">
     <figure class="about__portrait" data-sc-tilt="3">
       <img src="/assets/portrait-railing.webp" width="1200" height="1600" alt="${esc(S.portraitAlt)}">
@@ -696,7 +693,7 @@ function aboutPage(lang) {
 function eventsPage(lang) {
   const S = STR[lang];
   const body = `<div class="sc-wrap">
-  <header class="page-head"><p class="tempo">Allegretto</p><h1 class="page-title">${esc(S.events)}</h1></header>
+  <header class="page-head"><h1 class="page-title">${esc(S.events)}</h1></header>
   <section class="block"><h2 class="sec-title">${esc(S.upcoming)}</h2><ol class="evs">${groupEvents(upcoming).map((g) => eventRow(g, lang)).join('\n')}</ol></section>
   <details class="block archive">
     <summary><h2 class="sec-title">${esc(S.past)} <span class="archive__n">${past.length}</span></h2><svg class="archive__chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5l5 5 5-5"/></svg></summary>
@@ -713,7 +710,7 @@ function contactPage(lang) {
   const body = `<div class="sc-wrap contact">
   <div class="contact__intro">
   <div class="contact__text">
-  <header class="page-head"><p class="tempo">Coda</p><h1 class="page-title">${esc(S.contactTitle)}</h1></header>
+  <header class="page-head"><h1 class="page-title">${esc(S.contactTitle)}</h1></header>
   <p class="contact__lead">${esc(S.contactLead)}</p>
   </div>
   <figure class="contact__photo">
