@@ -20,7 +20,7 @@
     "seo_description_pl": "Alina Dzięcioł — kompozytorka. Współczesna muzyka klasyczna, akordeon i elektronika.",
     "seo_description_en": "Alina Dzięcioł — composer. Contemporary classical music, accordion and electronics.",
     "soundcloud": null,
-    "spotify": null,
+    "spotify": "https://open.spotify.com/artist/1ZyA7h7JlGTACQ3jSAnV6E",
     "teaching_pl": "Alina Dzięcioł uczy gry na akordeonie i pianinie oraz kompozycji.",
     "teaching_en": "Alina Dzięcioł teaches accordion, piano and composition.",
     "youtube": "https://www.youtube.com/@alinadziecio3205",
@@ -221,7 +221,8 @@
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=L0vp7md77fQ",
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-18T08:40:21.500Z"
+      "updated_at": "2026-12-18T08:40:21.500Z",
+      "spotify_url": "https://open.spotify.com/track/4VCpmVTxyfubkEb3gfK40C"
     },
     {
       "id": "cb3e46bd-e195-48d6-af70-cf9b50cd64e7",
@@ -249,7 +250,8 @@
       "score_url": null,
       "video_url": "https://www.youtube.com/watch?v=gY7kI0SrzTs",
       "created_at": "2026-11-10T10:41:04.429Z",
-      "updated_at": "2026-12-18T08:40:21.500Z"
+      "updated_at": "2026-12-18T08:40:21.500Z",
+      "spotify_url": "https://open.spotify.com/track/6dnrUL8m8oX8NR8VZirYUv"
     },
     {
       "id": "e1652999-2816-418c-92b6-542719d67b83",
@@ -2107,9 +2109,9 @@
       "event_time": null,
       "archived": false,
       "published": true,
-      "city": "",
-      "country": "",
-      "venue": "",
+      "city": "Kraków",
+      "country": "Polska",
+      "venue": "online",
       "link": "https://www.facebook.com/photo/?fbid=122144802567175784&set=a.122095314741175784",
       "poster_url": null,
       "role_pl": "Płyta",
