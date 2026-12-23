@@ -708,19 +708,8 @@ function contactPage(lang) {
   const st = D.settings;
   const social = [st.youtube && ['YouTube', st.youtube], st.instagram && ['Instagram', st.instagram]].filter(Boolean);
   const body = `<div class="sc-wrap contact">
-  <div class="contact__intro">
-  <div class="contact__text">
-  <header class="page-head"><h1 class="page-title">${esc(S.contactTitle)}</h1></header>
-  <p class="contact__lead">${esc(S.contactLead)}</p>
-  </div>
-  <figure class="contact__photo">
-    <picture>
-      <source media="(max-width: 860px)" srcset="/assets/electronics-m.webp">
-      <img src="/assets/electronics.webp" width="1920" height="1282" alt="${esc(S.electronicsAlt)}" loading="lazy">
-    </picture>
-    ${credit(lang, CREDIT.electronics)}
-  </figure>
-  </div>
+  <div class="contact__grid">
+  <header class="page-head"><h1 class="page-title">${esc(S.contactTitle)}</h1><p class="contact__lead">${esc(S.contactLead)}</p></header>
   <div class="contact__main">
   <form class="cform" data-key="${FORM_KEY}" data-subject="${esc(S.form.subject)}" data-sending="${esc(S.form.sending)}" data-ok="${esc(S.form.ok)}" data-fail="${esc(S.form.fail)}" data-off="${esc(S.form.off)}">
     <div class="cform__row">
@@ -736,8 +725,16 @@ function contactPage(lang) {
     <p class="cform__status" role="status" aria-live="polite"></p>
   </form>
   <!-- Email reveal card removed for now (user, 2026-12-17); site.js still supports .contact__card[data-m] if it returns. -->
-  </div>
   ${social.length ? `<div class="contact__more"><p class="contact__label">${esc(S.elsewhere)}</p><p class="contact__social">${social.map(([n, u]) => `<a class="ln" href="${esc(u)}" rel="me">${n}</a>`).join('')}</p></div>` : ''}
+  </div>
+  <figure class="contact__photo">
+    <picture>
+      <source media="(max-width: 860px)" srcset="/assets/electronics-m.webp">
+      <img src="/assets/electronics.webp" width="1920" height="1282" alt="${esc(S.electronicsAlt)}" loading="lazy">
+    </picture>
+    ${credit(lang, CREDIT.electronics)}
+  </figure>
+  </div>
 </div>`;
   return shell(lang, 'contact/', 'contact', `${S.contactTitle} | Alina Dzięcioł`, S.contactLead, body, 'page-contact', false);
 }

@@ -74,7 +74,8 @@ a { color: inherit; }
 .hero__light::before { content: ""; position: absolute; width: 70vmax; height: 70vmax; left: -35vmax; top: -35vmax; border-radius: 50%;
   background: radial-gradient(closest-side, color-mix(in oklab, var(--sc-accent) 13%, transparent), transparent 70%);
   transform: translate(calc(var(--sc-mx, .7) * 100vw), calc(var(--sc-my, .45) * 100svh)); transition: transform .5s var(--sc-ease-out); }
-.hero__copy { position: relative; z-index: 3; padding: clamp(7rem, 22vh, 13rem) var(--sc-gutter) var(--sc-8); max-width: 72rem; }
+.hero__copy { position: relative; z-index: 3; padding: clamp(7rem, 22vh, 13rem) var(--sc-gutter) var(--sc-8) max(var(--sc-gutter), calc((100% - var(--sc-maxw)) / 2 + var(--sc-gutter))); }
+.hero__copy > * { max-width: 64rem; }
 .hero__role { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.2rem; margin: 0 0 var(--sc-4); font-size: var(--sc-t-sm); color: var(--sc-ink); }
 .hero__role .tempo { margin: 0; }
 .hero__role span:last-child { color: var(--sc-ink-soft); flex-basis: 100%; padding-left: calc(5.6rem); }
@@ -106,7 +107,8 @@ a { color: inherit; }
 .andante { position: relative; display: grid; align-items: center; overflow: hidden; padding-block: clamp(4.5rem, 10vw, 8rem) clamp(2rem, 4vw, 3rem); }
 .andante__plate { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .14; filter: grayscale(.6);
   -webkit-mask-image: radial-gradient(ellipse at 70% 50%, #000 10%, transparent 70%); mask-image: radial-gradient(ellipse at 70% 50%, #000 10%, transparent 70%); }
-.andante__copy { position: relative; padding: 0 var(--sc-gutter); max-width: 70rem; }
+.andante__copy { position: relative; padding: 0 var(--sc-gutter) 0 max(var(--sc-gutter), calc((100% - var(--sc-maxw)) / 2 + var(--sc-gutter))); }
+.andante__copy > * { max-width: 64rem; }
 .andante__text { font-family: var(--sc-font-display); font-size: clamp(2rem, 1.2rem + 3vw, 4rem); line-height: 1.12; letter-spacing: -0.012em; margin: 0 0 var(--sc-6); text-wrap: balance; }
 
 /* ---------------------------------------------------------------- silence */
@@ -447,7 +449,7 @@ figcaption { font-size: var(--sc-t-xs); color: var(--sc-ink-soft); margin-top: v
 }
 
 /* ---------------------------------------------------------------- contact page */
-.contact { padding-bottom: clamp(3rem, 6vw, 6rem); }
+.contact { padding-bottom: 0; }
 .contact__reveal { border: 0; font: inherit; font-weight: 600; cursor: pointer; margin-top: var(--sc-2); }
 .contact__mail[hidden], .contact__acts[hidden] { display: none; }
 .contact__lead { font-family: var(--sc-font-display); font-size: var(--sc-t-xl); line-height: 1.2; max-width: 30ch; margin: 0 0 var(--sc-8); text-wrap: balance; }
@@ -515,12 +517,16 @@ figcaption { font-size: var(--sc-t-xs); color: var(--sc-ink-soft); margin-top: v
 .cform__status.is-bad { color: var(--sc-ink); }
 @media (max-width: 640px) { .cform__row { grid-template-columns: 1fr; } }
 
-/* Contact: title and lead on the left, the electronics photo uncropped on the right; form below */
-.contact__intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: var(--sc-8); align-items: end; margin-bottom: var(--sc-8); }
-.contact__intro .contact__lead { margin-bottom: 0; }
-.contact__photo { margin: 0; display: grid; gap: var(--sc-2); }
+/* Contact: title and lead where every page has its title; the form right under it,
+   the electronics photo beside it (sticky, like the About portrait); on phones the form first */
+.contact .page-head .contact__lead { margin: var(--sc-5) 0 0; }
+.contact__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--sc-8); align-items: start; }
+.contact__grid > .page-head { grid-column: 1; grid-row: 1; }
+.contact__main { grid-column: 1; grid-row: 2; }
+.contact__photo { grid-column: 2; grid-row: 1 / span 2; margin: 0; display: grid; gap: var(--sc-2); position: sticky; top: 7rem; }
 .contact__photo img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-radius: var(--sc-r-sm); box-shadow: var(--sc-e3); filter: brightness(.85) saturate(.85); }
 .contact__main .cform { max-width: 46rem; margin-bottom: 0; }
 @media (max-width: 1000px) {
-  .contact__intro { grid-template-columns: 1fr; gap: var(--sc-6); }
+  .contact__grid { grid-template-columns: 1fr; }
+  .contact__photo { grid-column: 1; grid-row: 3; position: static; margin-top: var(--sc-7); }
 }
