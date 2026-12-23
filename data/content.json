@@ -2123,27 +2123,6 @@
       "date": "2026-12-18"
     },
     {
-      "id": "cfbc7203-0f9b-4695-b389-7cdb77f54a42",
-      "event_date": "2026-12-24T00:00:00.000Z",
-      "event_time": null,
-      "archived": false,
-      "published": true,
-      "city": "Poznań",
-      "country": "Polska",
-      "venue": null,
-      "link": "https://akordeonoteka.pl/utwor.html?id=dzieciol-loops",
-      "poster_url": null,
-      "role_pl": "Koncert",
-      "role_en": "Concert",
-      "title_pl": "„Loops” na dwa akordeony",
-      "title_en": "“Loops” for two accordions",
-      "description_pl": null,
-      "description_en": null,
-      "created_at": "2026-12-23T15:26:04.016Z",
-      "updated_at": "2026-12-23T15:26:04.016Z",
-      "date": "2026-12-24"
-    },
-    {
       "id": "f5a7ec72-0e16-4a10-9eb3-dded966d3bbc",
       "event_date": "2027-01-03T00:00:00.000Z",
       "event_time": "15:00",
