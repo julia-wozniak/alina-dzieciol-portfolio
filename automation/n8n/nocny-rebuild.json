@@ -1,0 +1,80 @@
+{
+  "name": "Alina – nocny rebuild",
+  "nodes": [
+    {
+      "id": "42bca579-2cdc-4135-bbd9-6f4d74300a58",
+      "name": "Every night at 03:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 3,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "641a5b6f-0e57-4c8a-b330-e2bd51473de2",
+      "name": "Trigger Vercel rebuild",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        224,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.vercel.com/v1/integrations/deploy/<VERCEL_DEPLOY_HOOK>",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "c7062461-6d2c-4695-ac22-50da154f405a",
+      "name": "Sticky Note 6004854f",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -32,
+        -96
+      ],
+      "parameters": {
+        "content": "## Alina – nocny rebuild\nCodziennie o 03:00 (Europe/Warsaw) wywołuje Vercel Deploy Hook strony Aliny (gałąź `main`). Build dzieli wydarzenia na Najbliższe i Archiwum według daty builda, więc bez tego minione koncerty wisiałyby w Najbliższych.\n\nURL hooka jest sekretem: trzymamy go tylko tutaj, nie w repo. Błąd → Error Logger.",
+        "color": 4,
+        "width": 460,
+        "height": 260
+      }
+    }
+  ],
+  "connections": {
+    "Every night at 03:00": {
+      "main": [
+        [
+          {
+            "node": "Trigger Vercel rebuild",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "timezone": "Europe/Warsaw",
+    "executionOrder": "v1"
+  }
+}
