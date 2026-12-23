@@ -181,12 +181,10 @@
   if (btn && !reduce && 'Audio' in window) {
     btn.hidden = false;
     var label = btn.querySelector('.sound__label');
-    var next = btn.parentNode.querySelector('.sound__next');
     var audio = null, playing = false, fadeRaf = 0, VOL = 0.8;
     var set = function (on) {
       btn.setAttribute('aria-pressed', String(on));
       label.textContent = on ? btn.getAttribute('data-on') : btn.getAttribute('data-off');
-      if (next && on) next.hidden = false; // stays visible once shown, so the link can still be clicked
     };
     var fade = function (to, ms, done) {
       cancelAnimationFrame(fadeRaf);

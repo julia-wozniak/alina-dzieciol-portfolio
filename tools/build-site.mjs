@@ -35,7 +35,7 @@ const STR = {
     direct: 'Wolisz napisać ze swojej skrzynki?',
     mailLabel: 'E-mail', reveal: 'Pokaż adres e-mail', copy: 'Kopiuj adres', copied: 'Skopiowano', gmail: 'Napisz w Gmailu', mailApp: 'Otwórz program pocztowy', elsewhere: 'Obserwuj też',
     role1: 'Kompozytorka', role2: 'Muzyka współczesna i elektronika',
-    soundOn: 'Włącz dźwięk', soundOff: 'Wyłącz dźwięk', soundHint: 'Fragment muzyki Aliny Dzięcioł', soundNext: 'Nowy utwór – wkrótce', soundCta: 'Zobacz, co nadchodzi', spotify: 'Posłuchaj na Spotify',
+    soundOn: 'Posłuchaj, co nadchodzi', soundOff: 'Wyłącz dźwięk', soundHint: 'Fragment muzyki Aliny Dzięcioł', spotify: 'Posłuchaj na Spotify',
     toCatalogue: 'Katalog utworów', toAbout: 'O artystce',
     intro: 'Wprowadzenie', railTop: 'Początek',
     peakTitle: 'Notacja, instrumenty akustyczne i elektronika',
@@ -79,7 +79,7 @@ const STR = {
     direct: 'Prefer to write from your own inbox?',
     mailLabel: 'Email', reveal: 'Show email address', copy: 'Copy address', copied: 'Copied', gmail: 'Write in Gmail', mailApp: 'Open mail app', elsewhere: 'Follow',
     role1: 'Composer', role2: 'Contemporary music and electronics',
-    soundOn: 'Sound on', soundOff: 'Sound off', soundHint: 'An excerpt of music by Alina Dzięcioł', soundNext: 'New piece – coming soon', soundCta: 'See what’s coming', spotify: 'Listen on Spotify',
+    soundOn: 'Listen to what’s coming', soundOff: 'Sound off', soundHint: 'An excerpt of music by Alina Dzięcioł', spotify: 'Listen on Spotify',
     toCatalogue: 'Catalogue of works', toAbout: 'About Alina',
     intro: 'Introduction', railTop: 'Top',
     peakTitle: 'Notation, acoustic instruments and electronics',
@@ -432,7 +432,6 @@ ${bar(lang, '', 'home')}
         <svg viewBox="0 0 24 24" aria-hidden="true"><path class="sound__cone" d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="sound__waves" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>
         <span class="sound__label">${esc(S.soundOn)}</span>
       </button>
-      <span class="sound__next" hidden>${esc(S.soundNext)} · <a class="ln" href="${href(lang, 'events/')}">${esc(S.soundCta)}</a></span>
     </p>
   </div>
   <svg class="hero__staff" viewBox="0 0 1600 200" preserveAspectRatio="none" aria-hidden="true" data-sc-parallax="-0.16"><g>${staffLines(1600, 40, 20, 'sl')}</g></svg>

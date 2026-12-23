@@ -94,8 +94,6 @@ a { color: inherit; }
 .hero__near ellipse { fill: var(--sc-ink); } .hero__near .o { fill: none; stroke: var(--sc-accent); stroke-width: 2; }
 
 /* sound toggle */
-.sound__next { font-size: var(--sc-t-sm); color: var(--sc-ink-soft); animation: sound-next .5s var(--sc-ease-out) both; }
-@keyframes sound-next { from { opacity: 0; transform: translateY(3px); } }
 .work__listen { margin-top: 1rem; }
 .sound { display: inline-flex; align-items: center; gap: .55rem; font: inherit; font-size: var(--sc-t-sm); color: var(--sc-ink-soft); background: transparent; border: 1px solid var(--sc-hairline-strong); border-radius: var(--sc-r-pill); padding: .4rem .95rem .4rem .7rem; cursor: pointer; transition: color .16s var(--sc-ease-out), border-color .16s var(--sc-ease-out), transform .12s var(--sc-ease-out); }
 .sound:hover { color: var(--sc-ink); border-color: var(--sc-accent); }
