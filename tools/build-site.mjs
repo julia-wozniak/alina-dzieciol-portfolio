@@ -580,7 +580,7 @@ function worksPage(lang) {
   const row = (w) => {
     const inner = `<span class="wl__t">${t(w.title)}</span>
           <span class="wl__f">${t(L(w, 'forces', lang))}</span>
-          <span class="wl__k">${esc(S.kinds[w.kind] || w.kind)}${w.year_label ? `, ${esc(w.year_label)}` : ''}</span>
+          <span class="wl__k">${esc(S.kinds[w.kind] || w.kind)}${w.year_label ? `, <span class="nw">${esc(w.year_label)}</span>` : ''}</span>
           <span class="wl__rec">${hasVideo(w) ? `${playIcon}${esc(S.recording)}` : ''}</span>`;
     return `<li class="wl__row${w.catalog_only ? ' wl__row--plain' : ''}" data-kind="${w.kind}" data-rec="${hasVideo(w) ? 1 : 0}" data-q="${esc(q(w))}">
         ${w.catalog_only ? `<div class="wl__item">${inner}</div>` : `<a class="wl__item" href="${href(lang, `works/${w.slug}/`)}">${inner}</a>`}
@@ -719,7 +719,7 @@ function contactPage(lang) {
     <fieldset class="cform__topics"><legend>${esc(S.form.topic)}</legend>
       ${S.form.topics.map((t, i) => `<label class="cform__topic"><input type="radio" name="topic" value="${esc(t)}"${i === 0 ? ' checked' : ''}><span>${esc(t)}</span></label>`).join('')}
     </fieldset>
-    <p class="cform__field"><label for="cf-msg">${esc(S.form.message)}</label><textarea id="cf-msg" name="message" rows="6" required maxlength="5000"></textarea></p>
+    <p class="cform__field"><label for="cf-msg">${esc(S.form.message)}</label><textarea id="cf-msg" name="message" rows="5" required maxlength="5000"></textarea></p>
     <input class="cform__trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
     <p class="cform__act"><button type="submit" class="cta">${esc(S.form.send)}</button></p>
     <p class="cform__status" role="status" aria-live="polite"></p>
