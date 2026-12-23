@@ -3,7 +3,6 @@
 (function () {
   'use strict';
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   var clamp01 = function (x) { return x < 0 ? 0 : x > 1 ? 1 : x; };
   var sound = { onNote: null }; // filled in only after the visitor turns sound on
 
@@ -175,32 +174,41 @@
   frameTick();
 
   // ---------------------------------------------------------------- opt-in sound
-  // Silent by default. The module is loaded only after an explicit click.
+  // Silent by default. A recorded excerpt of Alina's music, fetched only on the first click
+  // and started inside the click itself so mobile browsers allow it. Loops; fades in and out
+  // (iOS ignores volume, so there it simply starts and stops).
   var btn = document.querySelector('.sound');
-  if (btn && fine && !reduce && 'Audio' in window) {
+  if (btn && !reduce && 'Audio' in window) {
     btn.hidden = false;
     var label = btn.querySelector('.sound__label');
-    var engine = null;
+    var audio = null, playing = false, fadeRaf = 0, VOL = 0.8;
     var set = function (on) {
       btn.setAttribute('aria-pressed', String(on));
       label.textContent = on ? btn.getAttribute('data-on') : btn.getAttribute('data-off');
-      try { on ? sessionStorage.setItem('ad-sound', '1') : sessionStorage.removeItem('ad-sound'); } catch (e) {}
+    };
+    var fade = function (to, ms, done) {
+      cancelAnimationFrame(fadeRaf);
+      var from = audio.volume, t0 = performance.now();
+      (function step(now) {
+        var k = Math.min(1, Math.max(0, (now - t0) / ms));
+        audio.volume = from + (to - from) * k;
+        if (k < 1) fadeRaf = requestAnimationFrame(step); else if (done) done();
+      })(t0);
     };
     btn.addEventListener('click', function () {
-      var on = btn.getAttribute('aria-pressed') !== 'true';
-      if (!on) { if (engine) engine.stop(); sound.onNote = null; set(false); return; }
-      var go = function () {
-        engine.start(document.querySelector('.hero'), document.querySelector('.hero__staff'));
-        sound.onNote = function (m) { engine.note(m.t); };
-        set(true);
-      };
-      if (engine) return go();
-      var s = document.createElement('script');
-      s.src = '/sound.js';
-      s.onload = function () { engine = window.AlinaSound; go(); };
-      document.head.appendChild(s);
+      if (playing) {
+        playing = false; set(false);
+        fade(0, 700, function () { if (!playing) audio.pause(); });
+        return;
+      }
+      if (!audio) { audio = new Audio('/assets/hero-sound.mp3'); audio.loop = true; audio.preload = 'auto'; }
+      playing = true; set(true);
+      audio.volume = 0;
+      var p = audio.play();
+      if (p && p.catch) p.catch(function () { playing = false; set(false); });
+      fade(VOL, 1200);
     });
-    addEventListener('pagehide', function () { if (engine) engine.stop(); });
+    addEventListener('pagehide', function () { if (audio) { audio.pause(); playing = false; set(false); } });
   }
 })();
 

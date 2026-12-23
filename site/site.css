@@ -100,6 +100,7 @@ a { color: inherit; }
 .sound__waves { opacity: .35; transition: opacity .16s; }
 .sound[aria-pressed="true"] { color: var(--sc-ink); border-color: var(--sc-accent); }
 .sound[aria-pressed="true"] .sound__waves { opacity: 1; stroke: var(--sc-accent); }
+@media (pointer: coarse) { .sound { min-height: 44px; padding: .55rem 1.1rem .55rem .85rem; } .sound:hover { color: var(--sc-ink-soft); border-color: var(--sc-hairline-strong); } .sound[aria-pressed="true"] { color: var(--sc-ink); border-color: var(--sc-accent); } }
 
 /* ---------------------------------------------------------------- Andante */
 .andante { position: relative; display: grid; align-items: center; overflow: hidden; padding-block: clamp(4.5rem, 10vw, 8rem) clamp(2rem, 4vw, 3rem); }
