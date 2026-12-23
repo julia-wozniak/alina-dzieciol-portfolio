@@ -546,8 +546,8 @@
       "forces_en": "clarinet and accordion",
       "description_pl": "Inspiracją był esej „Drzwi percepcji” Aldousa Huxleya.",
       "description_en": "Inspired by Aldous Huxley's essay “The Doors of Perception”.",
-      "extra_pl": "Kolejne wykonanie: 3.10.2026, XIV Konkurs Akordeonowy im. Andrzeja Krzanowskiego, Czechowice-Dziedzice (Batycki/Palmowski Duo, I nagroda): Adrian Palmowski (klarnet), Kacper Batycki (akordeon). Nagranie pochodzi z tego wykonania.",
-      "extra_en": "Further performance: 3.10.2026, 14th Andrzej Krzanowski Accordion Competition, Czechowice-Dziedzice (Batycki/Palmowski Duo, First Prize): Adrian Palmowski (clarinet), Kacper Batycki (accordion). The recording is from this performance.",
+      "extra_pl": "Kolejne wykonanie: 2.10.2026, XIV Konkurs Akordeonowy im. Andrzeja Krzanowskiego, Czechowice-Dziedzice (Batycki/Palmowski Duo, I nagroda): Adrian Palmowski (klarnet), Kacper Batycki (akordeon). Nagranie pochodzi z tego wykonania.",
+      "extra_en": "Further performance: 2.10.2026, 14th Andrzej Krzanowski Accordion Competition, Czechowice-Dziedzice (Batycki/Palmowski Duo, First Prize): Adrian Palmowski (clarinet), Kacper Batycki (accordion). The recording is from this performance.",
       "premiere_pl": "30.09.2022, XII Konkurs Akordeonowy im. Andrzeja Krzanowskiego, Czechowice-Dziedzice (JustDuo, I nagroda)",
       "premiere_en": "30.09.2022, 12th Andrzej Krzanowski Accordion Competition, Czechowice-Dziedzice (JustDuo, First Prize)",
       "performers": "JustDuo: Jan Styczyński (klarnet / clarinet), Tobiasz Urbaniak (akordeon / accordion)",
@@ -1725,7 +1725,7 @@
     },
     {
       "id": "3473057b-24c7-4f6d-902c-4adda7f37753",
-      "event_date": "2026-10-03T00:00:00.000Z",
+      "event_date": "2026-10-02T00:00:00.000Z",
       "event_time": null,
       "archived": false,
       "published": true,
@@ -1742,7 +1742,7 @@
       "description_en": "Batycki/Palmowski Duo: Kacper Batycki (accordion), Adrian Palmowski (clarinet). The duo won First Prize.",
       "created_at": "2026-12-18T08:40:21.478Z",
       "updated_at": "2026-12-18T08:40:21.500Z",
-      "date": "2026-10-03"
+      "date": "2026-10-02"
     },
     {
       "id": "d8ef59c5-a316-4605-9936-15fc45bcdb0d",
