@@ -205,12 +205,13 @@ function bar(lang, path, current) {
 </header>`;
 }
 
-function foot(lang) {
+// On the contact page the profile links already sit in the page body, so the footer drops its links there.
+function foot(lang, bare = false) {
   const S = STR[lang];
   const st = D.settings;
   return `<footer class="foot">
   <span>© ${new Date().getFullYear()} ${esc(S.copyright)}</span>
-  <span class="foot__links"><a href="${href(lang, 'contact/')}">${esc(S.nav.contact)}</a>${st.youtube ? `<a href="${esc(st.youtube)}" rel="me">YouTube</a>` : ''}${st.instagram ? `<a href="${esc(st.instagram)}" rel="me">Instagram</a>` : ''}${st.spotify ? `<a href="${esc(st.spotify)}" rel="me">Spotify</a>` : ''}</span>
+  ${bare ? '' : `<span class="foot__links"><a href="${href(lang, 'contact/')}">${esc(S.nav.contact)}</a>${st.youtube ? `<a href="${esc(st.youtube)}" rel="me">YouTube</a>` : ''}${st.instagram ? `<a href="${esc(st.instagram)}" rel="me">Instagram</a>` : ''}${st.spotify ? `<a href="${esc(st.spotify)}" rel="me">Spotify</a>` : ''}</span>`}
 </footer>`;
 }
 
@@ -547,7 +548,7 @@ ${body}
     <h2 class="coda__title">${esc(STR[lang].codaTitle)}</h2>
     <p class="coda__act"><a class="cta" href="${href(lang, 'contact/')}">${esc(STR[lang].cta)}</a></p>
   </div>` : ''}
-  ${foot(lang)}
+  ${foot(lang, current === 'contact')}
 </section>
 ${scripts}
 <script>ScrollCraft.mount(document.body);</script>
