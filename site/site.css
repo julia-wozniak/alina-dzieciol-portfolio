@@ -442,12 +442,14 @@ figcaption { font-size: var(--sc-t-xs); color: var(--sc-ink-soft); margin-top: v
 .coda__mail { font-size: var(--sc-t-base); }
 
 /* photo credits on full-bleed photos: small, quiet, inside the photo's corner */
-.credit { margin: 0; font-size: var(--sc-t-xs); color: var(--sc-ink-soft); letter-spacing: .01em; }
-.credit--hero { position: absolute; z-index: 6; right: var(--sc-gutter); bottom: var(--sc-5); }
-.credit--band { position: absolute; right: var(--sc-gutter); bottom: var(--sc-4); }
+.credit { margin: 0; font-size: .6875rem; line-height: 1; color: var(--sc-ink-soft); opacity: .45; letter-spacing: .03em; transition: opacity .3s; }
+.credit:hover { opacity: .9; }
+.credit--hero { position: absolute; z-index: 6; right: var(--sc-4); bottom: var(--sc-3); }
+.credit--band { position: absolute; right: var(--sc-4); bottom: var(--sc-3); }
 @media (max-width: 860px) {
-  .credit--hero { position: static; order: 3; padding: 0 var(--sc-gutter) var(--sc-5); margin-top: calc(var(--sc-5) * -1); }
-  .credit--band { bottom: var(--sc-2); }
+  .credit { font-size: .625rem; }
+  .credit--hero { position: static; order: 3; padding: 0 var(--sc-gutter) var(--sc-4); margin-top: calc(var(--sc-5) * -1); text-align: right; }
+  .credit--band { right: var(--sc-3); bottom: var(--sc-2); }
 }
 
 /* ---------------------------------------------------------------- contact page */
