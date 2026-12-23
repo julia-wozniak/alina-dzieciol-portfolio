@@ -177,7 +177,7 @@
   // ---------------------------------------------------------------- opt-in sound
   // Silent by default. The module is loaded only after an explicit click.
   var btn = document.querySelector('.sound');
-  if (btn && fine && !reduce && ('AudioContext' in window || 'webkitAudioContext' in window)) {
+  if (btn && fine && !reduce && 'Audio' in window) {
     btn.hidden = false;
     var label = btn.querySelector('.sound__label');
     var engine = null;
