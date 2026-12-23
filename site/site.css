@@ -76,9 +76,10 @@ a { color: inherit; }
   transform: translate(calc(var(--sc-mx, .7) * 100vw), calc(var(--sc-my, .45) * 100svh)); transition: transform .5s var(--sc-ease-out); }
 .hero__copy { position: relative; z-index: 3; padding: clamp(7rem, 22vh, 13rem) var(--sc-gutter) var(--sc-8) max(var(--sc-gutter), calc((100% - var(--sc-maxw)) / 2 + var(--sc-gutter))); }
 .hero__copy > * { max-width: 64rem; }
-.hero__role { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.2rem; margin: 0 0 var(--sc-4); font-size: var(--sc-t-sm); color: var(--sc-ink); }
+.hero__role { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .65rem; margin: 0 0 var(--sc-4); font-size: var(--sc-t-sm); color: var(--sc-ink); }
 .hero__role .tempo { margin: 0; }
-.hero__role span:last-child { color: var(--sc-ink-soft); flex-basis: 100%; padding-left: calc(5.6rem); }
+.hero__role span:last-child { color: var(--sc-ink-soft); }
+.hero__role span + span::before { content: "·"; margin-right: .65rem; color: var(--sc-accent); }
 .hero__name { margin: 0; font-family: var(--sc-font-display); font-weight: 400; line-height: .86; letter-spacing: -0.03em; }
 .hero__first { display: block; font-size: clamp(4.4rem, 13vw, 12rem); text-transform: uppercase; }
 .hero__last { display: block; font-size: clamp(4rem, 11.5vw, 11rem); font-style: italic; color: var(--sc-accent); padding-left: clamp(1.5rem, 11vw, 11rem); margin-top: -.06em; }
@@ -373,7 +374,7 @@ figcaption { font-size: var(--sc-t-xs); color: var(--sc-ink-soft); margin-top: v
   .hero__portrait { position: relative; width: 100%; height: 62svh; order: 0; }
   .hero__portrait img { -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 42%); mask-image: linear-gradient(to top, transparent 0%, #000 42%); }
   .hero__copy { padding: 0 var(--sc-gutter) var(--sc-8); margin-top: -9rem; }
-  .hero__role span:last-child { padding-left: 0; }
+  
   .hero__first { font-size: clamp(3.6rem, 19vw, 5.6rem); }
   .hero__last { font-size: clamp(3.4rem, 17vw, 5rem); padding-left: 1.2rem; }
   .hero__staff { top: calc(62svh - 9rem + 3.1rem); height: 5.2rem; }
