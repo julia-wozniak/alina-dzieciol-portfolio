@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Alina Dzięcioł – Instagram</title>
+<!--
+  Instagram template for Alina Dzięcioł (n8n → Gotenberg → PNG). No photos: type and staff only.
+  n8n puts the post as JSON into the #post-data script tag (placeholder below):
+  {
+    "format": "post" | "story",          post = 1080×1350, story = 1080×1920
+    "layout": "date" | "title" | "score",
+    "kicker": "Prawykonanie",            short tempo-style marking (italic, accent)
+    "headline": "Double bind",           main text, auto-fitted
+    "detail": "na cztery głosy, keyboard i dwóch perkusistów",   optional
+    "date": "17.01.2027",                optional (date layout needs it, or "year")
+    "time": "19:00",                     optional
+    "place": "Gare du Nord, Bazylea",    optional
+    "year": 2026                         optional, for awards without a day
+  }
+  Gotenberg: waitForExpression "window.postReady === true".
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500&display=block" rel="stylesheet">
+<style>
+  :root {
+    --canvas: #121829;
+    --surface: #182036;
+    --ink: #EEE9E0;
+    --ink-soft: #ABA8B6;
+    --accent: #C48AA0;
+    --burgundy: #7A3B4F;
+    --staff: rgba(238, 233, 224, .26);
+    --serif: "Instrument Serif", "Times New Roman", serif;
+    --sans: "Work Sans", system-ui, sans-serif;
+    --pad: 84px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--canvas); }
+  body { width: 1080px; height: 1350px; overflow: hidden; color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+  body.story { height: 1920px; }
+
+  .card { position: relative; width: 100%; height: 100%; overflow: hidden;
+          background: radial-gradient(110% 70% at 88% 6%, rgba(122,59,79,.40) 0%, rgba(122,59,79,0) 56%), var(--canvas); }
+  .card.title { background: radial-gradient(90% 60% at 6% 96%, rgba(122,59,79,.42) 0%, rgba(122,59,79,0) 60%), var(--canvas); }
+
+  .staff { position: absolute; left: 0; pointer-events: none; z-index: 1; }
+  .staff svg { width: 100%; height: 100%; display: block; overflow: visible; }
+  .staff line { stroke: var(--staff); stroke-width: 1.4; }
+
+  .text, .mark, .big, .gesture { position: absolute; z-index: 2; }
+  .text { left: var(--pad); right: var(--pad); bottom: 150px; }
+  .kicker { font-family: var(--serif); font-style: italic; font-size: 52px; line-height: 1.1; color: var(--accent); margin-bottom: 26px; }
+  .headline { font-family: var(--serif); font-weight: 400; line-height: .98; letter-spacing: -0.012em; text-wrap: balance; font-size: 132px; }
+  .detail { font-family: var(--serif); font-style: italic; font-size: 44px; line-height: 1.18; opacity: .92; margin-top: 18px; text-wrap: balance; }
+  .meta { display: flex; flex-wrap: wrap; gap: 10px 34px; margin-top: 40px; font-size: 30px; line-height: 1.3; color: var(--ink-soft); letter-spacing: .01em; }
+  .meta .date { font-family: var(--serif); font-size: 40px; line-height: 1.05; color: var(--ink); font-variant-numeric: lining-nums tabular-nums; }
+  .meta span { align-self: baseline; }
+
+  .mark { left: var(--pad); right: var(--pad); bottom: 62px; display: flex; justify-content: space-between; align-items: baseline;
+          font-size: 22px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
+  .mark b { font-family: var(--serif); font-weight: 400; font-size: 34px; letter-spacing: -0.005em; text-transform: none; color: var(--ink); }
+  .mark i { display: block; flex: 1; height: 1px; background: var(--staff); margin: 0 28px; transform: translateY(-9px); }
+
+  /* date: a large date crossed by the staff */
+  .big { left: calc(var(--pad) - 10px); top: 150px; font-family: var(--serif); font-size: 300px; line-height: .8; letter-spacing: -0.03em;
+         font-variant-numeric: lining-nums tabular-nums; }
+  .big small { display: block; font-size: 64px; letter-spacing: 0; color: var(--accent); font-style: italic; margin-top: 34px; }
+  .story .big { top: 300px; font-size: 340px; }
+
+  /* title: the headline is written on the staff, like a theme on a score */
+  .title .headline { font-style: italic; font-size: 150px; line-height: 1.02; }
+
+  /* score: an abstract notation gesture on a full-width staff */
+  .gesture { left: 0; width: 1080px; }
+  .gesture svg { opacity: .9; }
+  .gesture .note { fill: var(--ink); }
+  .gesture .note.hollow { fill: none; stroke: var(--ink); stroke-width: 2.4; }
+  .gesture .accent { fill: var(--accent); }
+  .gesture .stem, .gesture .beam { stroke: var(--ink); stroke-width: 2.4; fill: none; }
+  .gesture .gliss { stroke: var(--accent); stroke-width: 2.4; fill: none; stroke-dasharray: 2 8; stroke-linecap: round; }
+
+  /* story: keep text clear of Instagram's top and bottom UI */
+  .story .text { bottom: 330px; }
+  .story .mark { bottom: 250px; }
+  .story .headline { font-size: 150px; }
+  .story .title .headline { font-size: 170px; }
+</style>
+</head>
+<body>
+<script id="post-data" type="application/json">__POST_DATA__</script>
+<div class="card" id="card"></div>
+<script>
+(function () {
+  var d;
+  try { d = JSON.parse(document.getElementById('post-data').textContent); } catch (e) { d = { layout: 'title', headline: 'Brak danych' }; }
+  var format = d.format === 'story' ? 'story' : 'post';
+  var layout = ['date', 'title', 'score'].indexOf(d.layout) !== -1 ? d.layout : 'title';
+  var dm = String(d.date || '').match(/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/);
+  if (layout === 'date' && !dm && !d.year) layout = 'title';
+  document.body.className = format;
+  var W = 1080;
+  var card = document.getElementById('card');
+  card.className = 'card ' + layout;
+
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function staff(top, from, to, gap) {
+    gap = gap || 16;
+    var s = el('div', 'staff'); s.style.top = top + 'px'; s.style.left = from + 'px'; s.style.width = (to - from) + 'px'; s.style.height = (gap * 4) + 'px';
+    var svg = '<svg viewBox="0 0 100 ' + (gap * 4) + '" preserveAspectRatio="none">';
+    for (var i = 0; i < 5; i++) svg += '<line x1="0" x2="100" y1="' + (i * gap) + '" y2="' + (i * gap) + '" vector-effect="non-scaling-stroke"/>';
+    s.innerHTML = svg + '</svg>';
+    return s;
+  }
+  // Seeded random: the same headline always draws the same gesture.
+  var seed = 7; String(d.headline || '').split('').forEach(function (c) { seed = (seed * 31 + c.charCodeAt(0)) >>> 0; });
+  function rnd() { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
+
+  if (layout === 'date') {
+    var big = el('div', 'big');
+    if (dm) { big.textContent = dm[1] + '.' + (dm[2].length === 1 ? '0' + dm[2] : dm[2]); big.appendChild(el('small', null, dm[3])); }
+    else big.textContent = String(d.year);
+    card.appendChild(big);
+  }
+
+  var t = el('div', 'text');
+  if (d.kicker) t.appendChild(el('div', 'kicker', d.kicker));
+  var h = el('h1', 'headline', d.headline || ''); t.appendChild(h);
+  if (d.detail) t.appendChild(el('div', 'detail', d.detail));
+  var meta = el('div', 'meta');
+  if (d.date && layout !== 'date') meta.appendChild(el('span', 'date', d.date));
+  if (d.time) meta.appendChild(el('span', null, d.time));
+  if (d.place) meta.appendChild(el('span', null, d.place));
+  if (meta.childNodes.length) t.appendChild(meta);
+  card.appendChild(t);
+
+  var mark = el('div', 'mark'); mark.appendChild(el('b', null, 'Alina Dzięcioł')); mark.appendChild(el('i')); mark.appendChild(el('span', null, d.tag || 'kompozytorka'));
+  card.appendChild(mark);
+
+  function gesture(top) {
+    // A full-width staff with a few beamed note groups and a glissando: a nod to a printed score, not real music.
+    var gap = 26, hgt = gap * 4, y0 = 120, boxH = hgt + 260;
+    card.appendChild(staff(top + y0, 0, W, gap));
+    var g = el('div', 'gesture'); g.style.top = top + 'px'; g.style.height = boxH + 'px';
+    var svg = '<svg width="1080" height="' + boxH + '" viewBox="0 0 1080 ' + boxH + '">';
+    function head(cx, cy, hollow) { return '<ellipse class="note' + (hollow ? ' hollow' : '') + '" cx="' + cx + '" cy="' + cy + '" rx="13" ry="9.5" transform="rotate(-22 ' + cx + ' ' + cy + ')"/>'; }
+    var x = 140 + rnd() * 40;
+    for (var k = 0; k < 4 && x < 900; k++) {
+      var n = 2 + Math.floor(rnd() * 3), xs = [], ys = [];
+      var up = rnd() < 0.5; // stems up (beam above) or down (beam below)
+      var beamY = up ? y0 - 40 : y0 + hgt + 40;
+      for (var j = 0; j < n && x < 960; j++) {
+        var step = Math.floor(rnd() * 11) - 2;
+        var cy = y0 + hgt - step * (gap / 2);
+        xs.push(x); ys.push(cy);
+        svg += head(x, cy, k === 2 && j === 0);
+        var sx = up ? x + 13 : x - 13;
+        svg += '<line class="stem" x1="' + sx + '" y1="' + cy + '" x2="' + sx + '" y2="' + beamY + '"/>';
+        x += 50 + rnd() * 24;
+      }
+      var off = up ? 13 : -13;
+      svg += '<line class="beam" style="stroke-width:5.5" x1="' + (xs[0] + off) + '" y1="' + beamY + '" x2="' + (xs[xs.length - 1] + off) + '" y2="' + beamY + '"/>';
+      if (k === 1) {
+        var gx = x - 20, gy = ys[ys.length - 1], ex = gx + 200, ey = y0 + gap;
+        svg += '<path class="gliss" d="M ' + gx + ' ' + gy + ' C ' + (gx + 70) + ' ' + (gy + 40) + ', ' + (gx + 120) + ' ' + (ey - 50) + ', ' + ex + ' ' + ey + '"/>';
+        svg += '<circle class="accent" cx="' + (ex + 12) + '" cy="' + ey + '" r="11"/>';
+        x = ex + 90;
+      } else {
+        x += 60 + rnd() * 40;
+      }
+    }
+    g.innerHTML = svg + '</svg>';
+    card.appendChild(g);
+  }
+
+  function fit() {
+    var story = format === 'story';
+    var ceiling = layout === 'date' ? (story ? 900 : 640) : layout === 'score' ? (story ? 880 : 600) : (story ? 700 : 380);
+    var size = parseFloat(getComputedStyle(h).fontSize), guard = 0;
+    while (t.getBoundingClientRect().top < ceiling && size > 54 && guard++ < 80) { size -= 4; h.style.fontSize = size + 'px'; }
+    if (layout === 'title') {
+      var H = story ? 1920 : 1350, r0 = t.getBoundingClientRect();
+      var top0 = Math.max((H - r0.height) / 2 - (story ? 60 : 40), 150);
+      t.style.bottom = 'auto'; t.style.top = top0 + 'px';
+    }
+    var tr = t.getBoundingClientRect(), hr = h.getBoundingClientRect();
+    if (layout === 'date') {
+      var b = card.querySelector('.big').getBoundingClientRect();
+      card.appendChild(staff(b.top + b.height * 0.18, 0, W));
+      card.appendChild(staff(tr.top - 104, 0, 760));
+    } else if (layout === 'title') {
+      // The headline sits on the staff: its last line rests on the bottom line, as a theme would.
+      var fs = parseFloat(getComputedStyle(h).fontSize), gap = Math.round(fs * 0.12);
+      card.appendChild(staff(hr.bottom - fs * 0.24 - gap * 4, 0, W, gap));
+    } else {
+      gesture(story ? 520 : 230);
+    }
+    window.postReady = true;
+  }
+  document.fonts.ready.then(fit, fit);
+})();
+</script>
+</body>
+</html>
