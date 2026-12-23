@@ -51,7 +51,6 @@ const STR = {
     selected: 'Wybrane kompozycje', catalogue: 'Pełny katalog',
     catalogueLead: 'Wszystkie utwory, od najnowszych. Tytuły z opisem prowadzą do osobnych stron.',
     all: 'Wszystkie', filterKind: 'Rodzaj utworu',
-    worksLead: 'Wszystkie utwory od najnowszych. Wyróżnione tytuły mają własną stronę z opisem, a oznaczone ▸ także nagranie.',
     startHere: 'Posłuchaj na początek', search: 'Szukaj tytułu lub obsady', withRec: 'Z nagraniem',
     shown: 'Pokazano {n} z {total}', noMatch: 'Żaden utwór nie pasuje do tych filtrów.', clear: 'Wyczyść filtry',
     kindsPlural: { kameralny: 'Kameralne', solowy: 'Solowe', wokalny: 'Wokalne', elektroniczny: 'Elektroniczne', elektroakustyczny: 'Elektroakustyczne', orkiestrowy: 'Orkiestrowe' },
@@ -95,7 +94,6 @@ const STR = {
     selected: 'Selected works', catalogue: 'Complete catalogue',
     catalogueLead: 'Every work, newest first. Titles with a description open their own page.',
     all: 'All', filterKind: 'Type of work',
-    worksLead: 'Every work, newest first. Highlighted titles have their own page; those marked ▸ include a recording.',
     startHere: 'Start here', search: 'Search title or instrumentation', withRec: 'With recording',
     shown: 'Showing {n} of {total}', noMatch: 'No work matches these filters.', clear: 'Clear filters',
     kindsPlural: { kameralny: 'Chamber', solowy: 'Solo', wokalny: 'Vocal', elektroniczny: 'Electronic', elektroakustyczny: 'Electroacoustic', orkiestrowy: 'Orchestral' },
@@ -600,7 +598,6 @@ function worksPage(lang) {
   const body = `<div class="sc-wrap">
   <header class="page-head page-head--works">
     <h1 class="page-title">${esc(S.nav.works)}</h1>
-    <p class="sc-body soft works-lead">${esc(S.worksLead)}</p>
     <p class="works-jump"><a class="ln" href="#theatre">${esc(S.theatreLink)}</a></p>
   </header>
 
