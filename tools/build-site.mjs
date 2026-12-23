@@ -30,34 +30,34 @@ const STR = {
     htmlLang: 'pl', other: 'en', otherLabel: 'EN', selfLabel: 'PL',
     nav: { about: 'O artystce', works: 'Utwory', events: 'Wydarzenia', contact: 'Kontakt' },
     cta: 'Napisz do mnie',
-    contactTitle: 'Kontakt', contactLead: 'Zaproszenia na festiwale, zamówienia kompozytorskie i współpraca wykonawcza.',
-    form: { name: 'Imię i nazwisko', email: 'Twój e-mail', topic: 'Temat', topics: ['Zaproszenie na festiwal', 'Zamówienie kompozytorskie', 'Współpraca wykonawcza', 'Inne'], message: 'Wiadomość', send: 'Wyślij wiadomość', sending: 'Wysyłanie…', ok: 'Dziękuję, wiadomość została wysłana. Odpowiem najszybciej, jak to możliwe.', fail: 'Nie udało się wysłać wiadomości. Spróbuj ponownie albo napisz bezpośrednio na adres e-mail poniżej.', off: 'Formularz nie jest jeszcze aktywny. Napisz bezpośrednio na adres e-mail poniżej.', subject: 'Wiadomość ze strony' },
+    contactTitle: 'Kontakt', contactLead: 'Odpowiadam na zaproszenia festiwalowe, zamówienia kompozytorskie i propozycje współpracy z wykonawcami.',
+    form: { name: 'Imię i nazwisko', email: 'Adres e-mail', topic: 'Temat', topics: ['Zaproszenie na festiwal', 'Zamówienie kompozytorskie', 'Współpraca wykonawcza', 'Lekcje', 'Inne'], message: 'Wiadomość', send: 'Wyślij wiadomość', sending: 'Wysyłanie…', ok: 'Dziękuję, wiadomość została wysłana. Odpowiem najszybciej, jak to możliwe.', fail: 'Nie udało się wysłać wiadomości. Spróbuj ponownie za chwilę albo napisz na Instagramie.', off: 'Formularz nie jest jeszcze aktywny. Napisz, proszę, na Instagramie.', subject: 'Wiadomość ze strony' },
     direct: 'Wolisz napisać ze swojej skrzynki?',
-    mailLabel: 'E-mail', reveal: 'Pokaż adres e-mail', copy: 'Kopiuj adres', copied: 'Skopiowano', gmail: 'Napisz w Gmailu', mailApp: 'Otwórz program pocztowy', elsewhere: 'Gdzie indziej',
+    mailLabel: 'E-mail', reveal: 'Pokaż adres e-mail', copy: 'Kopiuj adres', copied: 'Skopiowano', gmail: 'Napisz w Gmailu', mailApp: 'Otwórz program pocztowy', elsewhere: 'Obserwuj też',
     role1: 'Kompozytorka', role2: 'Muzyka współczesna i elektronika',
     soundOn: 'Włącz dźwięk', soundOff: 'Wyłącz dźwięk', soundHint: 'Fragment muzyki Aliny Dzięcioł',
     toCatalogue: 'Katalog utworów', toAbout: 'O artystce',
     intro: 'Wprowadzenie', railTop: 'Początek',
     peakTitle: 'Notacja, instrumenty akustyczne i elektronika',
     peakCaption: 'Partytura gra: nuty zapalają się pod głowicą odtwarzania, a na końcu przechodzą w przebieg fali dźwiękowej.',
-    works: 'Wybrane kompozycje', allWorks: 'Wszystkie utwory i pełny katalog', recording: 'nagranie',
+    works: 'Wybrane kompozycje', allWorks: 'Pełny katalog utworów', recording: 'nagranie',
     awards: 'Najważniejsze osiągnięcia', more: 'Pozostałe wyróżnienia i stypendia', allAwards: 'Wszystkie nagrody i stypendia', awardsAll: 'Nagrody i stypendia', prevWork: 'Poprzedni utwór', nextWork: 'Następny utwór', theatreLink: 'Teatr i performans',
     press: 'Recenzje', readReview: 'Czytaj recenzję',
     recordings: 'Wybrane nagrania', recLead: 'Wykonania utworów Aliny Dzięcioł nagrane podczas koncertów i festiwali.',
     play: 'Odtwórz', radio: 'Audycja radiowa', listen: 'Posłuchaj audycji',
-    theatre: 'Teatr i performans', director: 'Reżyseria',
-    events: 'Wydarzenia', upcoming: 'Najbliższe', past: 'Archiwum', allEvents: 'Wszystkie wydarzenia', eventPage: 'Strona wydarzenia',
+    theatre: 'Teatr i performans', director: 'reżyseria',
+    events: 'Wydarzenia', upcoming: 'Najbliższe', upcomingHome: 'Najbliższe wydarzenia', past: 'Archiwum', allEvents: 'Wszystkie wydarzenia', eventPage: 'Strona wydarzenia',
     codaTitle: 'Zaproszenia na festiwale, zamówienia kompozytorskie i współpraca wykonawcza.',
     selected: 'Wybrane kompozycje', catalogue: 'Pełny katalog',
     catalogueLead: 'Wszystkie utwory, od najnowszych. Tytuły z opisem prowadzą do osobnych stron.',
     all: 'Wszystkie', filterKind: 'Rodzaj utworu',
-    worksLead: 'Wszystkie utwory od najnowszych. Jaśniejsze tytuły otwierają stronę utworu z opisem i nagraniem.',
-    startHere: 'Na początek', search: 'Szukaj tytułu lub obsady', withRec: 'Z nagraniem',
+    worksLead: 'Wszystkie utwory od najnowszych. Wyróżnione tytuły mają własną stronę z opisem, a oznaczone ▸ także nagranie.',
+    startHere: 'Posłuchaj na początek', search: 'Szukaj tytułu lub obsady', withRec: 'Z nagraniem',
     shown: 'Pokazano {n} z {total}', noMatch: 'Żaden utwór nie pasuje do tych filtrów.', clear: 'Wyczyść filtry',
     kindsPlural: { kameralny: 'Kameralne', solowy: 'Solowe', wokalny: 'Wokalne', elektroniczny: 'Elektroniczne', elektroakustyczny: 'Elektroakustyczne', orkiestrowy: 'Orkiestrowe' },
     moreRecs: 'Inne nagrania',
     duration: 'Czas trwania', premiere: 'Prawykonanie', performers: 'Wykonawcy', back: 'Wszystkie utwory',
-    aboutTitle: 'O artystce', teaching: 'Nauczanie', photo: 'fot.',
+    aboutTitle: 'O artystce', teaching: 'Nauczanie', teachingCta: 'Zapytaj o lekcje', photo: 'fot.',
     portraitAlt: 'Alina Dzięcioł', electronicsAlt: 'Alina Dzięcioł przy elektronice na żywo', concertAlt: 'Koncert Canti Spazializzati',
     follow: 'Profile', skip: 'Przejdź do treści', menu: 'Menu', close: 'Zamknij',
     indexLabel: 'Spis części strony',
@@ -65,40 +65,43 @@ const STR = {
     kinds: { kameralny: 'kameralny', solowy: 'solowy', wokalny: 'wokalny', elektroniczny: 'elektroniczny', elektroakustyczny: 'elektroakustyczny', orkiestrowy: 'orkiestrowy' },
     metaTitle: 'Alina Dzięcioł, kompozytorka',
     metaDesc: 'Alina Dzięcioł, kompozytorka. Muzyka współczesna, kameralna i elektroniczna.',
+    aboutDesc: 'Biogram, nagrody i stypendia Aliny Dzięcioł, kompozytorki muzyki współczesnej i elektronicznej.',
+    worksDesc: 'Katalog utworów Aliny Dzięcioł: muzyka kameralna, elektroakustyczna, elektroniczna i wokalna, z nagraniami.',
+    eventsDesc: 'Koncerty, spektakle i prawykonania z muzyką Aliny Dzięcioł: najbliższe wydarzenia i archiwum.',
     copyright: 'Alina Dzięcioł',
   },
   en: {
     htmlLang: 'en', other: 'pl', otherLabel: 'PL', selfLabel: 'EN',
     nav: { about: 'About', works: 'Works', events: 'Events', contact: 'Contact' },
     cta: 'Get in touch',
-    contactTitle: 'Contact', contactLead: 'Festival invitations, commissions and collaborations with performers.',
-    form: { name: 'Name', email: 'Your email', topic: 'Subject', topics: ['Festival invitation', 'Commission', 'Collaboration with performers', 'Other'], message: 'Message', send: 'Send message', sending: 'Sending…', ok: 'Thank you, your message has been sent. I will reply as soon as I can.', fail: 'The message could not be sent. Please try again or write directly to the email address below.', off: 'The form is not active yet. Please write directly to the email address below.', subject: 'Message from the website' },
+    contactTitle: 'Contact', contactLead: 'I welcome festival invitations, commissions and proposals for collaboration with performers.',
+    form: { name: 'Name', email: 'Email', topic: 'Subject', topics: ['Festival invitation', 'Commission', 'Collaboration with performers', 'Lessons', 'Other'], message: 'Message', send: 'Send message', sending: 'Sending…', ok: 'Thank you, your message has been sent. I will reply as soon as I can.', fail: 'The message could not be sent. Please try again shortly or message me on Instagram.', off: 'The form is not active yet. Please message me on Instagram.', subject: 'Message from the website' },
     direct: 'Prefer to write from your own inbox?',
-    mailLabel: 'Email', reveal: 'Show email address', copy: 'Copy address', copied: 'Copied', gmail: 'Write in Gmail', mailApp: 'Open mail app', elsewhere: 'Elsewhere',
+    mailLabel: 'Email', reveal: 'Show email address', copy: 'Copy address', copied: 'Copied', gmail: 'Write in Gmail', mailApp: 'Open mail app', elsewhere: 'Follow',
     role1: 'Composer', role2: 'Contemporary music and electronics',
     soundOn: 'Sound on', soundOff: 'Sound off', soundHint: 'An excerpt of music by Alina Dzięcioł',
     toCatalogue: 'Catalogue of works', toAbout: 'About Alina',
     intro: 'Introduction', railTop: 'Top',
     peakTitle: 'Notation, acoustic instruments and electronics',
     peakCaption: 'The score plays: notes light up under the playhead and finally turn into an electronic waveform.',
-    works: 'Selected works', allWorks: 'All works and the complete catalogue', recording: 'recording',
+    works: 'Selected works', allWorks: 'Complete catalogue of works', recording: 'recording',
     awards: 'Selected awards', more: 'Further distinctions and scholarships', allAwards: 'All awards and scholarships', awardsAll: 'Awards and scholarships', prevWork: 'Previous work', nextWork: 'Next work', theatreLink: 'Theatre and performance',
     press: 'Press', readReview: 'Read the review',
     recordings: 'Selected recordings', recLead: 'Performances of Alina Dzięcioł’s works, recorded at concerts and festivals.',
     play: 'Play', radio: 'Radio programme', listen: 'Listen to the programme',
-    theatre: 'Theatre and performance', director: 'Director',
-    events: 'Events', upcoming: 'Upcoming', past: 'Archive', allEvents: 'All events', eventPage: 'Event page',
+    theatre: 'Theatre and performance', director: 'director',
+    events: 'Events', upcoming: 'Upcoming', upcomingHome: 'Upcoming events', past: 'Archive', allEvents: 'All events', eventPage: 'Event page',
     codaTitle: 'Festival invitations, commissions and collaborations with performers.',
     selected: 'Selected works', catalogue: 'Complete catalogue',
     catalogueLead: 'Every work, newest first. Titles with a description open their own page.',
     all: 'All', filterKind: 'Type of work',
-    worksLead: 'Every work, newest first. Brighter titles open a page with a description and recording.',
+    worksLead: 'Every work, newest first. Highlighted titles have their own page; those marked ▸ include a recording.',
     startHere: 'Start here', search: 'Search title or instrumentation', withRec: 'With recording',
     shown: 'Showing {n} of {total}', noMatch: 'No work matches these filters.', clear: 'Clear filters',
     kindsPlural: { kameralny: 'Chamber', solowy: 'Solo', wokalny: 'Vocal', elektroniczny: 'Electronic', elektroakustyczny: 'Electroacoustic', orkiestrowy: 'Orchestral' },
     moreRecs: 'Other recordings',
     duration: 'Duration', premiere: 'Premiere', performers: 'Performers', back: 'All works',
-    aboutTitle: 'About', teaching: 'Teaching', photo: 'Photo:',
+    aboutTitle: 'About', teaching: 'Teaching', teachingCta: 'Ask about lessons', photo: 'Photo:',
     portraitAlt: 'Alina Dzięcioł', electronicsAlt: 'Alina Dzięcioł performing live electronics', concertAlt: 'Canti Spazializzati concert',
     follow: 'Profiles', skip: 'Skip to content', menu: 'Menu', close: 'Close',
     indexLabel: 'Page sections',
@@ -106,6 +109,9 @@ const STR = {
     kinds: { kameralny: 'chamber', solowy: 'solo', wokalny: 'vocal', elektroniczny: 'electronic', elektroakustyczny: 'electroacoustic', orkiestrowy: 'orchestral' },
     metaTitle: 'Alina Dzięcioł, composer',
     metaDesc: 'Alina Dzięcioł, composer. Contemporary chamber and electronic music.',
+    aboutDesc: 'Biography, awards and scholarships of Alina Dzięcioł, composer of contemporary and electronic music.',
+    worksDesc: 'Catalogue of works by Alina Dzięcioł: chamber, electroacoustic, electronic and vocal music, with recordings.',
+    eventsDesc: 'Concerts, theatre and premieres with music by Alina Dzięcioł: upcoming events and archive.',
     copyright: 'Alina Dzięcioł',
   },
 };
@@ -120,6 +126,10 @@ const paras = (s) => clean(s).split(/\n\s*\n/).map((p) => `<p>${esc(p.trim())}</
 const base = (lang) => (lang === 'pl' ? '/' : '/en/');
 const href = (lang, path = '') => base(lang) + path;
 const yearOf = (w) => w.year_label || w.year;
+// Performer roles are stored bilingual, "(klarnet / clarinet)"; each page shows its own language.
+const perf = (s, lang) => String(s ?? '').replace(/\(([^()]*?) \/ ([^()]*?)\)/g, (m, pl, en) => `(${lang === 'pl' ? pl : en})`).replace('zespół / ensemble', lang === 'pl' ? 'zespół' : 'ensemble');
+// City names are stored in Polish; the English pages use the English exonyms.
+const EN_PLACE = { Bazylea: 'Basel', Kolonia: 'Cologne', Ratyzbona: 'Regensburg', Warszawa: 'Warsaw', 'Narodowa Orkiestra Symfoniczna Polskiego Radia': 'Polish National Radio Symphony Orchestra (NOSPR)' };
 
 function fmtDate(iso, lang) {
   const [y, m, d] = iso.split('-').map(Number);
@@ -237,7 +247,7 @@ function workVideos(w, lang) {
   const recFor = (u) => D.recordings.find((r) => r.work_slug === w.slug && ytId(r.embed_url) === ytId(u));
   return urls.map((u) => {
     const r = urls.length > 1 ? recFor(u) : null;
-    const cap = r ? [r.performers, L(r, 'description', lang)].filter(Boolean) : [];
+    const cap = r ? [perf(r.performers, lang), L(r, 'description', lang)].filter(Boolean) : [];
     return `<figure class="work__video">${lite(u, w.title, lang, 'lite--wide')}${cap.length ? `<figcaption class="work__vcap">${cap.map((c, i) => i ? `<span class="soft">${t(c)}</span>` : `<span>${t(c)}</span>`).join('')}</figcaption>` : ''}</figure>`;
   }).join('\n  ');
 }
@@ -296,7 +306,7 @@ function eventRow(g, lang, compact = false) {
     const times = d.items.filter((x) => x.event_time);
     return `<li><time class="ev__day" datetime="${d.date}">${fmtDate(d.date, lang)}</time>${times.length ? `<span class="ev__times">${times.map((x) => `<time datetime="${x.date}T${esc(x.event_time)}">${esc(x.event_time)}</time>`).join('')}</span>` : ''}</li>`;
   }).join('');
-  const place = [e.venue, e.city, lang === 'en' ? null : e.country].filter((x) => x && x.trim()).map(clean);
+  const place = [e.venue, e.city, lang === 'en' ? null : e.country].filter((x) => x && x.trim()).map(clean).map((x) => (lang === 'en' && EN_PLACE[x]) || x);
   const desc = L(e, 'description', lang);
   const role = L(e, 'role', lang);
   return `<li class="ev">
@@ -395,7 +405,7 @@ ${bar(lang, '', 'home')}
     <li><a href="#andante" data-rail="andante"><span class="vh">${esc(S.intro)}</span></a></li>
     <li><a href="#maestoso" data-rail="maestoso"><span class="vh">${esc(S.awards)}</span></a></li>
     <li><a href="#notturno" data-rail="notturno"><span class="vh">${esc(S.recordings)}</span></a></li>
-    <li><a href="#allegretto" data-rail="allegretto"><span class="vh">${esc(S.upcoming)}</span></a></li>
+    <li><a href="#allegretto" data-rail="allegretto"><span class="vh">${esc(S.upcomingHome)}</span></a></li>
     <li><a href="#coda" data-rail="coda"><span class="vh">${esc(S.nav.contact)}</span></a></li>
   </ol>
 </nav>
@@ -480,7 +490,7 @@ ${bar(lang, '', 'home')}
       return `<article class="rec">
       ${lite(r.embed_url, r.title, lang)}
       <h3 class="rec__title"><a href="${href(lang, `works/${r.work_slug}/`)}">${t(r.title)}</a></h3>
-      <p class="rec__meta">${t(w ? L(w, 'forces', lang) : '')}${r.performers ? `<br>${t(r.performers)}` : ''}</p>
+      <p class="rec__meta">${t(w ? L(w, 'forces', lang) : '')}${r.performers ? `<br>${t(perf(r.performers, lang))}` : ''}</p>
     </article>`;
     }).join('\n')}
     ${radio.map((r) => `<article class="rec rec--radio">
@@ -500,7 +510,7 @@ ${bar(lang, '', 'home')}
 <!-- ALLEGRETTO: events as concert-programme rows -->
 <section id="allegretto" class="events sc-section" data-sc-act="flow" data-sc-drift="#121829">
   <div class="sc-wrap">
-    <header class="sec-head"><h2 class="sec-title">${esc(S.upcoming)}</h2></header>
+    <header class="sec-head"><h2 class="sec-title">${esc(S.upcomingHome)}</h2></header>
     <ol class="evs" data-sc-in data-sc-stagger="60">${ev.map((g) => eventRow(g, lang, true)).join('\n')}</ol>
     <p class="sec-more"><a class="ln" href="${href(lang, 'events/')}">${esc(S.allEvents)}</a></p>
   </div>
@@ -553,7 +563,7 @@ function theatreBlock(lang) {
         <span class="yr">${p.year}</span>
         <div class="play__body">
           <h3 class="play__title">${p.link ? `<a href="${esc(p.link)}" rel="noopener">${t(p.title)}</a>` : t(p.title)}</h3>
-          <p class="play__role">${t(L(p, 'role', lang))}${p.director ? `<span class="soft">, ${esc(S.director)}: ${t(p.director)}</span>` : ''}</p>
+          <p class="play__role">${t(L(p, 'role', lang))}${p.director ? `<span class="soft"> · ${esc(S.director)}: ${t(p.director)}</span>` : ''}</p>
           ${L(p, 'description', lang) ? `<p class="play__desc">${t(L(p, 'description', lang))}</p>` : ''}
           ${p.poster_url ? `<img class="play__poster" src="${esc(p.poster_url)}" alt="" loading="lazy">` : ''}
           ${[p.audio_url, p.audio2_url].filter(Boolean).map((a) => `<audio controls preload="none" src="${esc(a)}"></audio>`).join('')}
@@ -633,7 +643,7 @@ function worksPage(lang) {
   </div>
   ${theatreBlock(lang)}
 </div>`;
-  return shell(lang, 'works/', 'works', `${S.nav.works} | Alina Dzięcioł`, S.metaDesc, body, 'page-works');
+  return shell(lang, 'works/', 'works', `${S.nav.works} | Alina Dzięcioł`, S.worksDesc, body, 'page-works');
 }
 
 function workPage(lang, w) {
@@ -650,7 +660,7 @@ function workPage(lang, w) {
     <div><dt>${lang === 'pl' ? 'Rok' : 'Year'}</dt><dd class="yr">${esc(yearOf(w))}</dd></div>
     ${w.duration ? `<div><dt>${esc(S.duration)}</dt><dd class="yr">${esc(w.duration)}</dd></div>` : ''}
     ${prem ? `<div class="facts__wide"><dt>${esc(S.premiere)}</dt><dd>${esc(prem)}</dd></div>` : ''}
-    ${w.performers ? `<div class="facts__wide"><dt>${esc(S.performers)}</dt><dd>${t(w.performers)}</dd></div>` : ''}
+    ${w.performers ? `<div class="facts__wide"><dt>${esc(S.performers)}</dt><dd>${t(perf(w.performers, lang))}</dd></div>` : ''}
   </dl>
   ${workVideos(w, lang)}
   ${desc ? `<div class="work__desc sc-body">${paras(desc)}</div>` : ''}
@@ -681,13 +691,13 @@ function aboutPage(lang) {
     <div class="about__text sc-body">
       ${bio.map((p) => `<p>${esc(p)}</p>`).join('\n')}
       <h2 class="sec-title sec-title--sm">${esc(S.teaching)}</h2>
-      <p>${t(L(D.settings, 'teaching', lang))}</p>
+      <p>${t(L(D.settings, 'teaching', lang))} <a class="ln" href="${href(lang, 'contact/')}">${esc(S.teachingCta)}</a></p>
       <h2 class="sec-title sec-title--sm" id="awards">${esc(S.awardsAll)}</h2>
       <ol class="awl">${[...D.awards].sort((a, b) => b.year - a.year).map((a) => `<li><span class="yr">${a.year}</span><span><span class="awl__t">${t(L(a, 'title', lang))}</span>${L(a, 'description', lang) ? `<span class="awl__d">${t(L(a, 'description', lang))}</span>` : ''}</span></li>`).join('')}</ol>
     </div>
   </div>
 </div>`;
-  return shell(lang, 'about/', 'about', `${S.aboutTitle} | Alina Dzięcioł`, S.metaDesc, body, 'page-about');
+  return shell(lang, 'about/', 'about', `${S.aboutTitle} | Alina Dzięcioł`, S.aboutDesc, body, 'page-about');
 }
 
 function eventsPage(lang) {
@@ -700,7 +710,7 @@ function eventsPage(lang) {
     <ol class="evs evs--past">${groupEvents(past).map((g) => eventRow(g, lang)).join('\n')}</ol>
   </details>
 </div>`;
-  return shell(lang, 'events/', 'events', `${S.events} | Alina Dzięcioł`, S.metaDesc, body, 'page-events');
+  return shell(lang, 'events/', 'events', `${S.events} | Alina Dzięcioł`, S.eventsDesc, body, 'page-events');
 }
 
 function contactPage(lang) {
